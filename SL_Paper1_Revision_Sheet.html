@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Revision Sheet — MAA SL Paper 1 (No Calculator)</title>
+<script>
+MathJax = {
+  tex: {inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]']]},
+  options: {skipHtmlTags: ['script','noscript','style','textarea','pre']}
+};
+</script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:#f0f2f5;color:#1a1a2e;line-height:1.7;padding:20px}
+.container{max-width:900px;margin:0 auto}
+header{background:linear-gradient(135deg,#1a1a2e,#16213e);color:#fff;padding:40px 30px;border-radius:16px;margin-bottom:30px;text-align:center}
+header h1{font-size:1.8em;margin-bottom:8px}
+header .subtitle{font-size:1.1em;opacity:.85}
+header .badge{display:inline-block;background:#e94560;padding:6px 18px;border-radius:20px;font-size:.9em;margin-top:12px;font-weight:600}
+.question-card{background:#fff;border-radius:14px;padding:28px 30px;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,.07);border-left:5px solid #0f3460}
+.question-card h2{color:#0f3460;font-size:1.35em;margin-bottom:4px}
+.question-card .marks{color:#e94560;font-weight:600;font-size:.95em;margin-bottom:16px}
+.section-box{border-radius:10px;padding:16px 18px;margin-bottom:14px}
+.topic-box{background:#eef1ff;border-left:4px solid #3f51b5}
+.asking-box{background:#e8f5e9;border-left:4px solid #43a047}
+.skills-box{background:#fff3e0;border-left:4px solid #fb8c00}
+.mistakes-box{background:#fce4ec;border-left:4px solid #e53935}
+.review-box{background:#f3e5f5;border-left:4px solid #8e24aa}
+.example-box{background:#e0f7fa;border-left:4px solid #00838f}
+.tip-box{background:#fffde7;border-left:4px solid #f9a825}
+.section-box h3{font-size:1.05em;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.section-box ul,.section-box ol{margin-left:20px;margin-top:6px}
+.section-box li{margin-bottom:4px}
+.part-label{display:inline-block;background:#0f3460;color:#fff;padding:2px 10px;border-radius:6px;font-size:.85em;font-weight:600;margin:10px 0 6px}
+.summary-card{background:linear-gradient(135deg,#0f3460,#1a1a2e);color:#fff;border-radius:14px;padding:30px;margin-top:40px}
+.summary-card h2{margin-bottom:16px;font-size:1.4em}
+.summary-card table{width:100%;border-collapse:collapse;margin-top:12px}
+.summary-card th,.summary-card td{padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,.15)}
+.summary-card th{color:#e94560;font-size:.95em}
+.summary-card td{font-size:.92em}
+.checklist{list-style:none;padding:0;margin-top:14px}
+.checklist li{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.checklist li::before{content:'☐ ';font-size:1.1em}
+@media print{body{background:#fff;padding:10px}.question-card{box-shadow:none;border:1px solid #ccc;page-break-inside:avoid}header{background:#1a1a2e;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+details{margin-top:8px}
+details summary{cursor:pointer;font-weight:600;color:#0f3460;padding:4px 0}
+
+/* ===== LATEX-LIKE MATH STYLING ===== */
+@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap');
+
+mjx-container {
+  font-size: 115% !important;
+}
+mjx-container[display="true"] {
+  background: linear-gradient(135deg, #f8f9ff 0%, #f0f4ff 100%);
+  border: 1px solid #d0d8f0;
+  border-radius: 8px;
+  padding: 14px 20px !important;
+  margin: 14px 0 !important;
+  display: block !important;
+  overflow-x: auto;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.example-box mjx-container[display="true"] {
+  background: linear-gradient(135deg, #f0fafa 0%, #e6f7f7 100%);
+  border-color: #b2dfdb;
+}
+
+/* ===== COLLAPSIBLE SECTIONS ===== */
+details.q-details {
+  margin-top: 10px;
+}
+details.q-details > summary {
+  cursor: pointer;
+  background: linear-gradient(90deg, #e8eaf6, #f5f5f5);
+  border: 1px solid #c5cae9;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 1.0em;
+  color: #283593;
+  transition: all 0.2s;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+details.q-details > summary::-webkit-details-marker { display: none; }
+details.q-details > summary::before { content: '▶'; font-size: 0.8em; transition: transform 0.2s; display: inline-block; }
+details.q-details[open] > summary::before { transform: rotate(90deg); }
+details.q-details > summary:hover { background: linear-gradient(90deg, #c5cae9, #e8eaf6); }
+details.q-details[open] > summary {
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(90deg, #c5cae9, #dce0f5);
+  margin-bottom: 0;
+}
+details.q-details > .details-content {
+  border: 1px solid #c5cae9;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 16px;
+  background: #fafbff;
+}
+
+/* Mini Example collapsible */
+details.example-details {
+  margin-bottom: 14px;
+}
+details.example-details > summary {
+  cursor: pointer;
+  background: linear-gradient(90deg, #e0f7fa, #f0fafa);
+  border: 1px solid #80cbc4;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 1.0em;
+  color: #00695c;
+  transition: all 0.2s;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+details.example-details > summary::-webkit-details-marker { display: none; }
+details.example-details > summary::before { content: '▶'; font-size: 0.8em; transition: transform 0.2s; display: inline-block; }
+details.example-details[open] > summary::before { transform: rotate(90deg); }
+details.example-details > summary:hover { background: linear-gradient(90deg, #b2dfdb, #e0f7fa); }
+details.example-details[open] > summary {
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(90deg, #b2dfdb, #d0efeb);
+}
+details.example-details > .example-content {
+  border: 1px solid #80cbc4;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 16px;
+  background: #f0fafa;
+}
+
+/* Key formula highlight */
+.formula-highlight {
+  background: #fff3e0;
+  border-left: 4px solid #ff9800;
+  padding: 10px 16px;
+  border-radius: 6px;
+  margin: 8px 0;
+}
+
+/* Responsive tweak */
+@media (max-width: 600px) {
+  mjx-container { font-size: 105% !important; }
+  mjx-container[display="true"] { padding: 10px 12px !important; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>Revision Sheet — MAA SL Paper 1</h1>
+<div class="subtitle">IB Mathematics: Analysis and Approaches — Standard Level</div>
+<div class="badge">NO CALCULATOR — 80 marks — 1 hour 30 minutes</div>
+</header>
+<!-- ==================== QUESTION 1 ==================== -->
+<div class="question-card">
+<h2>Question 1</h2>
+<div class="marks">Maximum mark: 5 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Algebra — Logarithm Laws (Properties of ln)</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>You are given three separate expressions involving \(\ln\) (natural logarithm). For each one, you must simplify it and write the result in the form \(\ln k\), where \(k\) is a positive integer.</p>
+<p class="part-label">Part (a) — 1 mark</p>
+<p>Simplify \(\ln 3 + \ln 4\). Use the addition rule of logarithms.</p>
+<p class="part-label">Part (b) — 2 marks</p>
+<p>Simplify \(3\ln 2\). Use the power rule of logarithms.</p>
+<p class="part-label">Part (c) — 2 marks</p>
+<p>Simplify \(-\ln\!\dfrac{1}{2}\). Use the power/reciprocal rule of logarithms.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li><strong>Addition rule:</strong> \(\ln a + \ln b = \ln(ab)\)</li>
+<li><strong>Power rule:</strong> \(n\ln a = \ln(a^n)\)</li>
+<li><strong>Negative/reciprocal rule:</strong> \(-\ln a = \ln\!\left(\dfrac{1}{a}\right)\) and \(-\ln\!\dfrac{1}{a}=\ln a\)</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Writing \(\ln 3 + \ln 4 = \ln 7\) — you multiply, not add, the arguments.</li>
+<li>Forgetting the power rule: \(3\ln 2 \neq \ln 6\); it equals \(\ln 2^3 = \ln 8\).</li>
+<li>Not knowing how to handle a negative sign in front of \(\ln\).</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Go back to your <strong>logarithm laws</strong> notes. Memorise the three key rules:</p>
+<ol>
+<li>\(\ln a + \ln b = \ln(ab)\)</li>
+<li>\(\ln a - \ln b = \ln\!\dfrac{a}{b}\)</li>
+<li>\(n\ln a = \ln(a^n)\)</li>
+</ol>
+<p>Practice: simplify expressions like \(2\ln 5 + \ln 3\), \(\ln 8 - \ln 2\), \(-\ln 4\), etc.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a)</strong> \(\ln 3 + \ln 4 = \ln(3 \times 4) = \ln 12\)</p>
+<p><strong>(b)</strong> \(3\ln 2 = \ln(2^3) = \ln 8\)</p>
+<p><strong>(c)</strong> \(-\ln\!\dfrac{1}{2} = \ln\!\left(\dfrac{1}{2}\right)^{-1} = \ln 2\)</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>Always check your final answer is in the required form. Here, \(\ln k\) with \(k \in \mathbb{Z}^+\). If your answer looks like \(\ln\!\frac{1}{3}\), that is <em>not</em> in the correct form — keep simplifying.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 2 ==================== -->
+<div class="question-card">
+<h2>Question 2</h2>
+<div class="marks">Maximum mark: 5 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Calculus — Integration (Anti-differentiation with initial condition)</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>You are given the derivative \(g'(x) = \cos x + e^{2x}\) and an initial condition \(g(0) = 7\).</p>
+<ol>
+<li>Integrate \(g'(x)\) to find \(g(x)\) (remember the \(+C\)).</li>
+<li>Use the condition \(g(0) = 7\) to find the constant \(C\).</li>
+</ol>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Integration of \(\cos x \to \sin x\)</li>
+<li>Integration of \(e^{2x} \to \dfrac{1}{2}e^{2x}\)</li>
+<li>Adding the constant of integration \(+C\)</li>
+<li>Substituting the initial condition to solve for \(C\)</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Forgetting the factor \(\dfrac{1}{2}\) when integrating \(e^{2x}\).</li>
+<li>Writing \(\int \cos x\, dx = -\sin x\) instead of \(+\sin x\).</li>
+<li>Forgetting the \(+C\), or forgetting to find its value using \(g(0)=7\).</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review the standard integrals: \(\int \cos x\,dx = \sin x + C\) and \(\int e^{ax}\,dx = \dfrac{1}{a}e^{ax}+C\). Then practise "find \(f(x)\) given \(f'(x)\) and a point" problems.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+\[g(x) = \int (\cos x + e^{2x})\,dx = \sin x + \tfrac{1}{2}e^{2x} + C\]
+<p>Apply \(g(0)=7\):</p>
+\[\sin 0 + \tfrac{1}{2}e^{0} + C = 7 \implies 0 + \tfrac{1}{2} + C = 7 \implies C = \tfrac{13}{2}\]
+\[g(x) = \sin x + \tfrac{1}{2}e^{2x} + \tfrac{13}{2}\]
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>When integrating \(e^{kx}\), always divide by the coefficient of \(x\). Write \(\int e^{kx}\,dx = \frac{1}{k}e^{kx}+C\) as your first step — this avoids careless errors.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 3 ==================== -->
+<div class="question-card">
+<h2>Question 3</h2>
+<div class="marks">Maximum mark: 5 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Functions — Reading Graphs, Inverse Functions, Composite Functions</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>You are given the graph of \(y = f(x)\) for \(-6 \leq x \leq 5\).</p>
+<p class="part-label">Part (a) — 1 mark</p>
+<p>Read the value of \(f(-3)\) directly from the graph.</p>
+<p class="part-label">Part (b) — 1 mark</p>
+<p>State the <strong>domain</strong> of \(f^{-1}\). Remember: the domain of the inverse function equals the <strong>range</strong> of the original function.</p>
+<p class="part-label">Part (c) — 3 marks</p>
+<p>Solve \(f(2x - 7) = -3\). First find which input gives output \(-3\) from the graph, then solve \(2x - 7 = \text{that value}\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Reading function values from a graph</li>
+<li>Understanding that domain of \(f^{-1}\) = range of \(f\)</li>
+<li>Solving equations of the form \(f(\text{expression}) = k\) by reading \(f^{-1}(k)\) from the graph</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Confusing domain and range when finding the domain of \(f^{-1}\).</li>
+<li>Forgetting that the domain of \(f^{-1}\) is the <em>range</em> (y-values) of \(f\), not the x-values.</li>
+<li>In part (c), solving \(f(x) = -3\) but forgetting to then solve \(2x - 7 = \text{answer}\).</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review <strong>inverse functions</strong> and their relationship to the original function. Key facts:</p>
+<ul>
+<li>Domain of \(f^{-1}\) = Range of \(f\)</li>
+<li>Range of \(f^{-1}\) = Domain of \(f\)</li>
+</ul>
+<p>Practise reading graphs to find \(f(a)\) and \(f^{-1}(b)\).</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>General method for part (c):</strong></p>
+<p>If \(f(2x-7) = -3\), find from the graph which value \(a\) satisfies \(f(a) = -3\).</p>
+<p>Then: \(2x - 7 = a \implies x = \dfrac{a + 7}{2}\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>"Write down" means no working is needed and it should be quick — usually just reading a value from a graph. Don't overthink it!</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 4 ==================== -->
+<div class="question-card">
+<h2>Question 4</h2>
+<div class="marks">Maximum mark: 6 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Statistics &amp; Probability — Conditional Probability, Independence</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>You are given: \(P(A') = \dfrac{3}{4}\), \(P(A \cup B) = \dfrac{3}{4}\), and \(P(B \mid A) = \dfrac{2}{3}\).</p>
+<p class="part-label">Part (a) — 3 marks</p>
+<p>Find \(P(A \cap B)\) using the conditional probability formula.</p>
+<p class="part-label">Part (b) — 3 marks</p>
+<p>Show that \(A\) and \(B\) are independent by verifying \(P(A \cap B) = P(A) \cdot P(B)\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>\(P(A) = 1 - P(A')\)</li>
+<li>Conditional probability: \(P(B \mid A) = \dfrac{P(A \cap B)}{P(A)}\)</li>
+<li>Addition rule: \(P(A \cup B) = P(A) + P(B) - P(A \cap B)\)</li>
+<li>Independence test: \(P(A \cap B) = P(A) \cdot P(B)\)</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Confusing \(P(A')\) and \(P(A)\) — remember \(P(A') = 1 - P(A)\).</li>
+<li>Using the wrong formula for conditional probability.</li>
+<li>For "show" questions: stating events are independent without verifying with calculations.</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review the <strong>probability formulas</strong> in your formula booklet. Key formulas:</p>
+<ul>
+<li>\(P(B|A) = \dfrac{P(A \cap B)}{P(A)}\)</li>
+<li>\(P(A \cup B) = P(A) + P(B) - P(A \cap B)\)</li>
+<li>Independent ⟺ \(P(A \cap B) = P(A) \cdot P(B)\)</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>\(P(A) = 1 - \dfrac{3}{4} = \dfrac{1}{4}\)</p>
+<p>\(P(A \cap B) = P(B|A) \times P(A) = \dfrac{2}{3} \times \dfrac{1}{4} = \dfrac{1}{6}\)</p>
+<p>From the addition rule: \(P(B) = P(A\cup B) - P(A) + P(A\cap B) = \dfrac{3}{4} - \dfrac{1}{4} + \dfrac{1}{6} = \dfrac{2}{3}\)</p>
+<p>Check: \(P(A) \times P(B) = \dfrac{1}{4} \times \dfrac{2}{3} = \dfrac{1}{6} = P(A\cap B)\) ✓ → Independent.</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>For "Show that" questions, you must clearly show <em>both sides</em> of the equation equal the same value. Don't just state "they're independent" — compute \(P(A) \cdot P(B)\) and show it equals \(P(A \cap B)\).</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 5 ==================== -->
+<div class="question-card">
+<h2>Question 5</h2>
+<div class="marks">Maximum mark: 7 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Algebra — Quadratic Discriminant, Nature of Roots</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>The equation \(x^2 + kx + 15 - k = 0\) has <strong>two distinct real roots</strong>.</p>
+<p class="part-label">Part (a) — 5 marks</p>
+<p>Use the discriminant condition \(\Delta &gt; 0\) to find the values of \(k\).</p>
+<p class="part-label">Part (b) — 2 marks</p>
+<p>Find values of \(k\) where both roots are <strong>both positive</strong> or <strong>both negative</strong>. Use sum and product of roots.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Discriminant: \(\Delta = b^2 - 4ac &gt; 0\) for two distinct real roots</li>
+<li>Solving a quadratic inequality</li>
+<li>Sum of roots \(= -\dfrac{b}{a}\), Product of roots \(= \dfrac{c}{a}\)</li>
+<li>Both roots same sign ⟹ product &gt; 0</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Using \(\Delta \geq 0\) instead of \(\Delta &gt; 0\) (the question says <em>distinct</em>).</li>
+<li>Incorrectly factorising the quadratic in \(k\).</li>
+<li>Forgetting that "both positive or both negative" means product &gt; 0 (and then splitting by sign of the sum).</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review <strong>discriminant analysis</strong> and <strong>Vieta's formulas</strong>:</p>
+<ul>
+<li>For \(ax^2+bx+c=0\): sum of roots = \(-b/a\), product = \(c/a\)</li>
+<li>Two distinct real roots ⟹ \(\Delta &gt; 0\)</li>
+</ul>
+<p>Practise solving quadratic inequalities using number lines or sign diagrams.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a)</strong> Here \(a=1,\, b=k,\, c=15-k\):</p>
+\[\Delta = k^2 - 4(1)(15-k) = k^2 + 4k - 60 &gt; 0\]
+\[(k+10)(k-6) &gt; 0 \implies k &lt; -10 \text{ or } k &gt; 6\]
+<p><strong>(b)</strong> Both roots same sign → product &gt; 0: \(15 - k &gt; 0 \implies k &lt; 15\).</p>
+<p>Both positive → sum &gt; 0: \(-k &gt; 0 \implies k &lt; 0\). Combined with \(\Delta &gt; 0\): \(k &lt; -10\).</p>
+<p>Both negative → sum &lt; 0: \(-k &lt; 0 \implies k &gt; 0\). Combined: \(6 &lt; k &lt; 15\).</p>
+<p><strong>Answer:</strong> \(k &lt; -10\) or \(6 &lt; k &lt; 15\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>When a question says "two distinct real roots", always use <strong>strict inequality</strong> \(\Delta &gt; 0\), not \(\Delta \geq 0\). This is a common place to lose a mark.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 6 ==================== -->
+<div class="question-card">
+<h2>Question 6</h2>
+<div class="marks">Maximum mark: 6 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Statistics — Normal Distribution (Symmetry &amp; Empirical Rule)</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>\(X \sim N(7, a^2)\) and \(Y \sim N(19, a^2)\), where \(a &gt; 0\). Both distributions have the <strong>same standard deviation</strong>.</p>
+<p class="part-label">Part (a) — 2 marks</p>
+<p>Find \(b\) such that \(P(X &gt; b) = P(Y &gt; 22)\). Use the symmetry property — both are the same number of standard deviations from their means.</p>
+<p class="part-label">Part (b) — 1 mark</p>
+<p>Write down \(P(7 - a &lt; X &lt; 7 + a)\). This is the probability within one standard deviation of the mean.</p>
+<p class="part-label">Part (c) — 3 marks</p>
+<p>Given \(a = 3\), find \(P(Y &lt; 22)\). Use the empirical rule (68-95-99.7).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Standardisation: \(z = \dfrac{x - \mu}{\sigma}\)</li>
+<li>Symmetry of normal distributions with equal standard deviations</li>
+<li>Empirical rule: ≈68% within 1σ, ≈95% within 2σ, ≈99.7% within 3σ</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Not recognising that the key insight is equal standard deviations.</li>
+<li>Giving an over-precise answer for part (b) — 0.68 is expected (2 s.f.).</li>
+<li>In part (c), confusing \(P(Y &lt; 22)\) with \(P(Y &gt; 22)\).</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Revise the <strong>empirical rule</strong> (68-95-99.7 rule) and how normal distributions work. Key idea: if two normal distributions have the same σ, then equal tail probabilities correspond to equal distances from the mean.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a)</strong> \(22\) is \(22 - 19 = 3\) above \(Y\)'s mean. Since both have the same σ, \(b\) is \(3\) above \(X\)'s mean: \(b = 7 + 3 = 10\).</p>
+<p><strong>(b)</strong> \(P(\mu - \sigma &lt; X &lt; \mu + \sigma) \approx 0.68\)</p>
+<p><strong>(c)</strong> With \(a = 3\): \(22 = 19 + 3 = \mu_Y + \sigma\). So \(P(Y &lt; 22) = P(Y &lt; \mu + \sigma)\).</p>
+<p>By the empirical rule: \(P(\mu - \sigma &lt; Y &lt; \mu + \sigma) \approx 0.68\), so \(P(Y &lt; \mu + \sigma) \approx \dfrac{1 + 0.68}{2} = 0.84\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>When a question says "approximate value", it's a strong hint to use the 68-95-99.7 rule — not a calculator (which you don't have on Paper 1 anyway!).</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 7 ==================== -->
+<div class="question-card">
+<h2>Question 7</h2>
+<div class="marks">Maximum mark: 15 — Section B</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Trigonometry — Sinusoidal Modelling (Ferris Wheel), Differentiation of Trig</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>A Ferris wheel has diameter 72 m, lowest point 8 m above ground, and period 12 minutes. The height function is \(h(t) = a\cos(bt) + 44\).</p>
+<p class="part-label">Part (a)(i) — 2 marks</p>
+<p>Find \(a\). Use the fact that at \(t = 0\) (lowest point), \(h = 8\).</p>
+<p class="part-label">Part (a)(ii) — 2 marks</p>
+<p>Find \(b\). Use the period formula: period \(= \dfrac{2\pi}{b}\).</p>
+<p class="part-label">Part (b) — 2 marks</p>
+<p>Sketch the graph of \(h\) for \(0 \leq t \leq 12\). Label the max point and endpoints.</p>
+<p class="part-label">Part (c) — 5 marks</p>
+<p>Find \(T\) where the seat is at least 26 m above ground. Solve \(h(t) \geq 26\) and find the duration.</p>
+<p class="part-label">Part (d)(i) — 2 marks</p>
+<p>Find \(h'(t)\).</p>
+<p class="part-label">Part (d)(ii) — 2 marks</p>
+<p>Find when the height is decreasing at its fastest rate (most negative \(h'(t)\)).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Interpreting physical context → trig model parameters</li>
+<li>Period = \(\dfrac{2\pi}{b}\)</li>
+<li>Solving trigonometric inequalities</li>
+<li>Differentiation: \(\dfrac{d}{dx}[\cos(bx)] = -b\sin(bx)\)</li>
+<li>Understanding rate of change from the derivative</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Getting the sign of \(a\) wrong — since the seat <em>starts</em> at the lowest point, \(a\) must be <strong>negative</strong> (cosine starts at max when positive).</li>
+<li>Confusing diameter (72) with radius (36).</li>
+<li>Using degrees instead of radians for \(b\).</li>
+<li>For part (c), solving the equation but forgetting to find the <em>duration</em> \(T\).</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Revise <strong>trigonometric modelling</strong>. For \(h(t) = a\cos(bt) + d\):</p>
+<ul>
+<li>\(|a|\) = amplitude = (max − min)/2</li>
+<li>\(d\) = vertical shift = (max + min)/2</li>
+<li>Period \(= 2\pi / b\)</li>
+<li>If function starts at minimum, then \(a &lt; 0\).</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a)(i):</strong> Lowest = 8, so: \(8 = a\cos(0) + 44 = a + 44 \implies a = -36\).</p>
+<p><strong>(a)(ii):</strong> Period = 12, so: \(\dfrac{2\pi}{b} = 12 \implies b = \dfrac{\pi}{6}\).</p>
+<p><strong>(c):</strong> Solve \(-36\cos\!\left(\dfrac{\pi t}{6}\right) + 44 \geq 26\):</p>
+\[\cos\!\left(\frac{\pi t}{6}\right) \leq \frac{1}{2} \implies \frac{\pi}{3} \leq \frac{\pi t}{6} \leq \frac{5\pi}{3} \implies 2 \leq t \leq 10\]
+<p>So \(T = 10 - 2 = 8\) minutes.</p>
+<p><strong>(d)(i):</strong> \(h'(t) = -36 \times \left(-\dfrac{\pi}{6}\right)\sin\!\left(\dfrac{\pi t}{6}\right) = 6\pi\sin\!\left(\dfrac{\pi t}{6}\right)\)</p>
+<p><strong>(d)(ii):</strong> Decreasing fastest → \(h'(t)\) most negative → \(\sin\!\left(\dfrac{\pi t}{6}\right) = -1 \implies t = 9\) minutes.</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>In Ferris wheel problems, always establish: (1) Is the model cosine or sine? (2) Does the seat start at the bottom or somewhere else? This tells you the sign of \(a\) immediately.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 8 ==================== -->
+<div class="question-card">
+<h2>Question 8</h2>
+<div class="marks">Maximum mark: 16 — Section B</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Functions — Quadratics, Logarithmic Functions, Domain &amp; Asymptotes</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Consider \(f(x) = \log_k(5 - 4x - x^2)\) where \(a &lt; x &lt; b\) and \(k &gt; 1\).</p>
+<p class="part-label">Part (a)(i) — 2 marks</p>
+<p>Solve \(5 - 4x - x^2 = 0\) by factorising or using the quadratic formula.</p>
+<p class="part-label">Part (a)(ii) — 2 marks</p>
+<p>Find where \(5 - 4x - x^2 &gt; 0\) (the region between the roots).</p>
+<p class="part-label">Part (b)(i)(ii) — 1+1 marks</p>
+<p>Write down \(a\) and \(b\), the vertical asymptotes (where the argument of the log = 0).</p>
+<p class="part-label">Part (c) — 4 marks</p>
+<p>Find exact \(x\) where \(f(x) = 0\), i.e., where \(\log_k(\ldots) = 0 \implies \text{argument} = 1\).</p>
+<p class="part-label">Part (d) — 6 marks</p>
+<p>Given the graph has maximum value 2, find \(k\). The max of \(f\) occurs where the argument is maximised.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Solving quadratic equations (factorising or formula)</li>
+<li>Quadratic inequalities</li>
+<li>Properties of logarithms: \(\log_k 1 = 0\), \(\log_k a = b \iff a = k^b\)</li>
+<li>Completing the square to find the maximum of the quadratic</li>
+<li>Understanding domain restrictions for \(\log\) (argument must be positive)</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Factorising \(5-4x-x^2\) incorrectly — try rewriting as \(-(x^2+4x-5)\).</li>
+<li>Forgetting that \(\log_k(1) = 0\), not \(\log_k(0) = 0\).</li>
+<li>Not completing the square correctly to find the maximum of the quadratic.</li>
+<li>In part (d), forgetting that the max of \(f\) happens where the argument of the log is at its maximum.</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review <strong>logarithmic functions</strong> and their properties. Key ideas:</p>
+<ul>
+<li>\(\log_k(x) = 0 \iff x = 1\)</li>
+<li>\(\log_k(x) = n \iff x = k^n\)</li>
+<li>The domain of \(\log_k(g(x))\) is where \(g(x) &gt; 0\)</li>
+</ul>
+<p>Also review <strong>completing the square</strong> to find the vertex of a quadratic.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a)(i):</strong> \(5 - 4x - x^2 = 0 \implies -(x^2+4x-5) = 0 \implies -(x+5)(x-1) = 0\)</p>
+<p>So \(x = -5\) or \(x = 1\).</p>
+<p><strong>(a)(ii):</strong> \(5-4x-x^2 &gt; 0\) when \(-5 &lt; x &lt; 1\).</p>
+<p><strong>(b):</strong> \(a = -5\), \(b = 1\).</p>
+<p><strong>(c):</strong> \(f(x) = 0 \implies 5-4x-x^2 = 1 \implies x^2+4x-4 = 0 \implies x = -2 \pm 2\sqrt{2}\).</p>
+<p><strong>(d):</strong> Max of argument: complete the square: \(-(x+2)^2 + 9\). Maximum = 9 at \(x=-2\).</p>
+<p>So \(\log_k 9 = 2 \implies k^2 = 9 \implies k = 3\) (since \(k &gt; 1\)).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>For composite function questions like \(\log_k(\text{quadratic})\), always start by analysing the <em>inner</em> function (the quadratic) first — find its roots, domain, and vertex — then apply the log properties.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 9 ==================== -->
+<div class="question-card">
+<h2>Question 9</h2>
+<div class="marks">Maximum mark: 15 — Section B</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Calculus — Optimisation (Minimising Total Length)</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>A garden of total area 60 m² is divided into 8 identical rectangles, each \(x\) by \(y\), arranged in a 4 × 2 grid. Rope encloses and divides them.</p>
+<p class="part-label">Part (a) — 2 marks</p>
+<p>Express \(y\) in terms of \(x\) using the area constraint.</p>
+<p class="part-label">Part (b) — 2 marks</p>
+<p>Show that the total rope length is \(T = 12x + \dfrac{75}{x}\).</p>
+<p class="part-label">Part (c) — 2 marks</p>
+<p>Find \(\dfrac{dT}{dx}\).</p>
+<p class="part-label">Part (d)(i) — 3 marks</p>
+<p>Find \(k\) where \(\dfrac{dT}{dx} = 0\).</p>
+<p class="part-label">Part (d)(ii) — 2 marks</p>
+<p>Find \(T\) when \(x = k\).</p>
+<p class="part-label">Part (d)(iii) — 2 marks</p>
+<p>Find \(y\) when \(x = k\).</p>
+<p class="part-label">Part (e)(i) — 1 mark</p>
+<p>Find \(\dfrac{d^2T}{dx^2}\).</p>
+<p class="part-label">Part (e)(ii) — 1 mark</p>
+<p>Justify whether \(T\) has a local minimum or maximum at \(x = k\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Setting up expressions from a geometric context</li>
+<li>Expressing one variable in terms of another (using area constraint)</li>
+<li>Differentiation of \(x^{-1}\) terms: \(\dfrac{d}{dx}\left(\dfrac{a}{x}\right) = -\dfrac{a}{x^2}\)</li>
+<li>Setting derivative = 0 to find critical points</li>
+<li>Second derivative test for nature of stationary point</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Incorrectly counting the number of horizontal and vertical lines of rope.</li>
+<li>Differentiating \(\dfrac{75}{x}\) incorrectly — remember \(\dfrac{d}{dx}(75x^{-1}) = -75x^{-2}\).</li>
+<li>Forgetting to take the positive root when solving for \(x\).</li>
+<li>Stating min/max without using the second derivative test (for "justify").</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review <strong>optimisation problems</strong>. The standard method is:</p>
+<ol>
+<li>Write the quantity to optimise in terms of one variable.</li>
+<li>Differentiate and set equal to zero.</li>
+<li>Solve, then use the second derivative test.</li>
+</ol>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a):</strong> \(8xy = 60 \implies y = \dfrac{15}{2x}\)</p>
+<p><strong>(b):</strong> In a 4×2 grid: 3 horizontal lines of length \(4x\), 5 vertical lines of length \(2y\):</p>
+\[T = 3(4x) + 5(2y) = 12x + 10y = 12x + 10 \cdot \frac{15}{2x} = 12x + \frac{75}{x}\]
+<p><strong>(c):</strong> \(\dfrac{dT}{dx} = 12 - \dfrac{75}{x^2}\)</p>
+<p><strong>(d)(i):</strong> \(12 - \dfrac{75}{x^2} = 0 \implies x^2 = \dfrac{75}{12} = \dfrac{25}{4} \implies x = \dfrac{5}{2}\), so \(k = \dfrac{5}{2}\).</p>
+<p><strong>(d)(ii):</strong> \(T = 12 \times \dfrac{5}{2} + \dfrac{75}{5/2} = 30 + 30 = 60\)</p>
+<p><strong>(d)(iii):</strong> \(y = \dfrac{15}{2 \times 5/2} = \dfrac{15}{5} = 3\)</p>
+<p><strong>(e)(i):</strong> \(\dfrac{d^2T}{dx^2} = \dfrac{150}{x^3}\). <strong>(e)(ii):</strong> At \(x = \dfrac{5}{2}\): \(\dfrac{d^2T}{dx^2} = \dfrac{150}{(5/2)^3} = 9.6 &gt; 0\) → local <strong>minimum</strong>.</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>In "Show that" questions (like part (b)), you must clearly show every step — don't skip from the diagram to the final formula. The marks are for the <em>working</em>, not the answer.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== SUMMARY ==================== -->
+<div class="summary-card">
+<h2>📋 Revision Summary — SL Paper 1</h2>
+<table>
+<tr><th>Q</th><th>Topic</th><th>Key Concept</th><th>Marks</th></tr>
+<tr><td>1</td><td>Algebra</td><td>Logarithm laws (ln rules)</td><td>5</td></tr>
+<tr><td>2</td><td>Calculus</td><td>Integration with initial condition</td><td>5</td></tr>
+<tr><td>3</td><td>Functions</td><td>Graph reading, inverse functions</td><td>5</td></tr>
+<tr><td>4</td><td>Probability</td><td>Conditional probability, independence</td><td>6</td></tr>
+<tr><td>5</td><td>Algebra</td><td>Discriminant, nature of roots</td><td>7</td></tr>
+<tr><td>6</td><td>Statistics</td><td>Normal distribution, empirical rule</td><td>6</td></tr>
+<tr><td>7</td><td>Trigonometry</td><td>Sinusoidal modelling (Ferris wheel)</td><td>15</td></tr>
+<tr><td>8</td><td>Functions</td><td>Logarithmic functions, quadratics</td><td>16</td></tr>
+<tr><td>9</td><td>Calculus</td><td>Optimisation (min/max with second derivative)</td><td>15</td></tr>
+</table>
+<h3 style="margin-top:24px">✅ Self-Check Revision Checklist</h3>
+<ul class="checklist">
+<li>I can apply all three log laws confidently (addition, subtraction, power)</li>
+<li>I can integrate standard functions and use initial conditions to find C</li>
+<li>I can read values from graphs and understand domain/range of inverse functions</li>
+<li>I know the formulas for conditional probability and how to test for independence</li>
+<li>I can use the discriminant and Vieta's formulas for roots of quadratics</li>
+<li>I understand the empirical rule (68-95-99.7) for normal distributions</li>
+<li>I can model real-world problems with trigonometric functions and find parameters</li>
+<li>I can work with logarithmic functions: domain, zeros, and maximum values</li>
+<li>I can set up and solve optimisation problems using calculus</li>
+<li>I can use the second derivative test to justify min/max</li>
+</ul>
+</div>
+</div>
+</body>
+</html>

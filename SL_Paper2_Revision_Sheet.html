@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Revision Sheet — MAA SL Paper 2 (Calculator)</title>
+<script>
+MathJax = {
+  tex: {inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]']]},
+  options: {skipHtmlTags: ['script','noscript','style','textarea','pre']}
+};
+</script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:#f0f2f5;color:#1a1a2e;line-height:1.7;padding:20px}
+.container{max-width:900px;margin:0 auto}
+header{background:linear-gradient(135deg,#004d40,#00695c);color:#fff;padding:40px 30px;border-radius:16px;margin-bottom:30px;text-align:center}
+header h1{font-size:1.8em;margin-bottom:8px}
+header .subtitle{font-size:1.1em;opacity:.85}
+header .badge{display:inline-block;background:#ff6f00;padding:6px 18px;border-radius:20px;font-size:.9em;margin-top:12px;font-weight:600}
+.question-card{background:#fff;border-radius:14px;padding:28px 30px;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,.07);border-left:5px solid #00695c}
+.question-card h2{color:#00695c;font-size:1.35em;margin-bottom:4px}
+.question-card .marks{color:#ff6f00;font-weight:600;font-size:.95em;margin-bottom:16px}
+.section-box{border-radius:10px;padding:16px 18px;margin-bottom:14px}
+.topic-box{background:#e0f2f1;border-left:4px solid #00897b}
+.asking-box{background:#e8f5e9;border-left:4px solid #43a047}
+.skills-box{background:#fff3e0;border-left:4px solid #fb8c00}
+.mistakes-box{background:#fce4ec;border-left:4px solid #e53935}
+.review-box{background:#f3e5f5;border-left:4px solid #8e24aa}
+.example-box{background:#e0f7fa;border-left:4px solid #00838f}
+.tip-box{background:#fffde7;border-left:4px solid #f9a825}
+.section-box h3{font-size:1.05em;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.section-box ul,.section-box ol{margin-left:20px;margin-top:6px}
+.section-box li{margin-bottom:4px}
+.part-label{display:inline-block;background:#00695c;color:#fff;padding:2px 10px;border-radius:6px;font-size:.85em;font-weight:600;margin:10px 0 6px}
+.summary-card{background:linear-gradient(135deg,#004d40,#00695c);color:#fff;border-radius:14px;padding:30px;margin-top:40px}
+.summary-card h2{margin-bottom:16px;font-size:1.4em}
+.summary-card table{width:100%;border-collapse:collapse;margin-top:12px}
+.summary-card th,.summary-card td{padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,.15)}
+.summary-card th{color:#ff6f00;font-size:.95em}
+.summary-card td{font-size:.92em}
+.checklist{list-style:none;padding:0;margin-top:14px}
+.checklist li{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.checklist li::before{content:'☐ ';font-size:1.1em}
+@media print{body{background:#fff;padding:10px}.question-card{box-shadow:none;border:1px solid #ccc;page-break-inside:avoid}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* ===== LATEX-LIKE MATH STYLING ===== */
+@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap');
+
+mjx-container {
+  font-size: 115% !important;
+}
+mjx-container[display="true"] {
+  background: linear-gradient(135deg, #f8f9ff 0%, #f0f4ff 100%);
+  border: 1px solid #d0d8f0;
+  border-radius: 8px;
+  padding: 14px 20px !important;
+  margin: 14px 0 !important;
+  display: block !important;
+  overflow-x: auto;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.example-box mjx-container[display="true"] {
+  background: linear-gradient(135deg, #f0fafa 0%, #e6f7f7 100%);
+  border-color: #b2dfdb;
+}
+
+/* ===== COLLAPSIBLE SECTIONS ===== */
+details.q-details {
+  margin-top: 10px;
+}
+details.q-details > summary {
+  cursor: pointer;
+  background: linear-gradient(90deg, #e8eaf6, #f5f5f5);
+  border: 1px solid #c5cae9;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 1.0em;
+  color: #283593;
+  transition: all 0.2s;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+details.q-details > summary::-webkit-details-marker { display: none; }
+details.q-details > summary::before { content: '▶'; font-size: 0.8em; transition: transform 0.2s; display: inline-block; }
+details.q-details[open] > summary::before { transform: rotate(90deg); }
+details.q-details > summary:hover { background: linear-gradient(90deg, #c5cae9, #e8eaf6); }
+details.q-details[open] > summary {
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(90deg, #c5cae9, #dce0f5);
+  margin-bottom: 0;
+}
+details.q-details > .details-content {
+  border: 1px solid #c5cae9;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 16px;
+  background: #fafbff;
+}
+
+/* Mini Example collapsible */
+details.example-details {
+  margin-bottom: 14px;
+}
+details.example-details > summary {
+  cursor: pointer;
+  background: linear-gradient(90deg, #e0f7fa, #f0fafa);
+  border: 1px solid #80cbc4;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 1.0em;
+  color: #00695c;
+  transition: all 0.2s;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+details.example-details > summary::-webkit-details-marker { display: none; }
+details.example-details > summary::before { content: '▶'; font-size: 0.8em; transition: transform 0.2s; display: inline-block; }
+details.example-details[open] > summary::before { transform: rotate(90deg); }
+details.example-details > summary:hover { background: linear-gradient(90deg, #b2dfdb, #e0f7fa); }
+details.example-details[open] > summary {
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(90deg, #b2dfdb, #d0efeb);
+}
+details.example-details > .example-content {
+  border: 1px solid #80cbc4;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 16px;
+  background: #f0fafa;
+}
+
+/* Key formula highlight */
+.formula-highlight {
+  background: #fff3e0;
+  border-left: 4px solid #ff9800;
+  padding: 10px 16px;
+  border-radius: 6px;
+  margin: 8px 0;
+}
+
+/* Responsive tweak */
+@media (max-width: 600px) {
+  mjx-container { font-size: 105% !important; }
+  mjx-container[display="true"] { padding: 10px 12px !important; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>Revision Sheet — MAA SL Paper 2</h1>
+<div class="subtitle">IB Mathematics: Analysis and Approaches — Standard Level</div>
+<div class="badge">CALCULATOR ALLOWED — 80 marks — 1 hour 30 minutes</div>
+</header>
+<!-- ==================== QUESTION 1 ==================== -->
+<div class="question-card">
+<h2>Question 1</h2>
+<div class="marks">Maximum mark: 6 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Calculus — Increasing/Decreasing Functions, Concavity (using GDC)</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>The derivative is given: \(f'(x) = 4 + 2x - 3e^x\).</p>
+<p class="part-label">Part (a) — 3 marks</p>
+<p>Find values of \(x\) where \(f\) is <strong>decreasing</strong>. This means find where \(f'(x) &lt; 0\). Use your GDC to solve \(f'(x) = 0\), then determine the interval.</p>
+<p class="part-label">Part (b) — 3 marks</p>
+<p>Find values of \(x\) where the graph is <strong>concave-up</strong>. Find \(f''(x)\) first, then solve \(f''(x) &gt; 0\) using the GDC.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Decreasing ⟺ \(f'(x) &lt; 0\)</li>
+<li>Concave-up ⟺ \(f''(x) &gt; 0\)</li>
+<li>Differentiation of \(e^x\): \(\dfrac{d}{dx}(e^x) = e^x\)</li>
+<li>Using GDC to solve transcendental equations</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Mixing up "decreasing" (need \(f' &lt; 0\)) with "concave down" (need \(f'' &lt; 0\)).</li>
+<li>Forgetting to find \(f''(x)\) for the concavity part.</li>
+<li>Not using the GDC — these equations can't be solved algebraically easily.</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Make sure you know the difference between:</p>
+<ul>
+<li><strong>Increasing/Decreasing</strong> → determined by \(f'(x)\)</li>
+<li><strong>Concave-up/Concave-down</strong> → determined by \(f''(x)\)</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a):</strong> Graph \(y = 4 + 2x - 3e^x\) on your GDC. Find the zeros (approximately \(x \approx -0.619\) and \(x \approx 1.512\)). \(f'(x) &lt; 0\) outside the roots, so \(f\) is decreasing for \(x &lt; -0.619\) or \(x &gt; 1.51\).</p>
+<p><strong>(b):</strong> \(f''(x) = 2 - 3e^x\). Set \(f''(x) = 0\): \(2 - 3e^x = 0 \implies e^x = \frac{2}{3} \implies x = \ln\frac{2}{3} \approx -0.405\).</p>
+<p>Concave-up when \(f''(x) &gt; 0\): \(x &lt; \ln\frac{2}{3}\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>On Paper 2, always use your GDC to find the roots of \(f'(x) = 0\) — don't waste time trying to solve transcendental equations algebraically. But still show the setup (equation) before writing the answer.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 2 ==================== -->
+<div class="question-card">
+<h2>Question 2</h2>
+<div class="marks">Maximum mark: 5 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>3D Geometry — 3D Distance, Surface Area of Hemisphere</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>A hemisphere has centre \(A(6, -1, -3)\) and point \(B(4, -5, -9)\) on the curved surface.</p>
+<p class="part-label">Part (a) — 2 marks</p>
+<p>Find \(|AB|\), the radius of the hemisphere, using the 3D distance formula.</p>
+<p class="part-label">Part (b) — 3 marks</p>
+<p>Find the total surface area of the solid hemisphere (curved surface + flat circular base).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>3D distance: \(|AB| = \sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}\)</li>
+<li>Hemisphere surface area: curved part \(= 2\pi r^2\), flat base \(= \pi r^2\), total \(= 3\pi r^2\)</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Using the 2D distance formula instead of 3D.</li>
+<li>Forgetting to include the flat base in the total surface area (giving \(2\pi r^2\) instead of \(3\pi r^2\)).</li>
+<li>Arithmetic errors inside the square root.</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review <strong>3D coordinate geometry</strong>: distance formula, midpoints. Also review surface area formulas for spheres and hemispheres.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>\(|AB| = \sqrt{(4-6)^2+(-5-(-1))^2+(-9-(-3))^2} = \sqrt{4+16+36} = \sqrt{56} = 2\sqrt{14}\)</p>
+<p>Total surface area \(= 3\pi r^2 = 3\pi(56) = 168\pi \approx 528\) cm².</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>Read carefully whether the question asks for the <strong>total</strong> surface area or just the <strong>curved</strong> surface area. "Solid hemisphere" usually means include the flat base.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 3 ==================== -->
+<div class="question-card">
+<h2>Question 3</h2>
+<div class="marks">Maximum mark: 4 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Trigonometry — Tangent Function, Period, Finding Parameters</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Given \(f(x) = a\tan(2x) + b\), the graph passes through \(\left(\dfrac{\pi}{12}, 5\right)\) and \(\left(\dfrac{\pi}{3}, 7\right)\).</p>
+<p class="part-label">Part (a) — 1 mark</p>
+<p>Write down the period of \(f\). The period of \(\tan(2x)\) is \(\dfrac{\pi}{2}\).</p>
+<p class="part-label">Part (b) — 3 marks</p>
+<p>Substitute both points into \(f(x) = a\tan(2x) + b\) to get two simultaneous equations and solve for \(a\) and \(b\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Period of \(\tan(kx) = \dfrac{\pi}{k}\)</li>
+<li>Exact trig values: \(\tan\dfrac{\pi}{6} = \dfrac{1}{\sqrt{3}}\), \(\tan\dfrac{2\pi}{3} = -\sqrt{3}\)</li>
+<li>Solving simultaneous equations</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Using the period formula for sine/cosine (\(2\pi/k\)) instead of tangent (\(\pi/k\)).</li>
+<li>Not correctly evaluating \(\tan\left(2 \cdot \dfrac{\pi}{12}\right) = \tan\dfrac{\pi}{6}\).</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review the <strong>tangent function</strong>: period, asymptotes, and exact values. Remember that \(\tan\) has period \(\pi\), so \(\tan(kx)\) has period \(\dfrac{\pi}{k}\).</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a):</strong> Period of \(\tan(2x)\) is \(\dfrac{\pi}{2}\).</p>
+<p><strong>(b):</strong> Substituting \(\left(\dfrac{\pi}{12}, 5\right)\): \(a\tan\!\left(\dfrac{\pi}{6}\right) + b = 5 \implies \dfrac{a}{\sqrt{3}} + b = 5\)</p>
+<p>Substituting \(\left(\dfrac{\pi}{3}, 7\right)\): \(a\tan\!\left(\dfrac{2\pi}{3}\right) + b = 7 \implies -a\sqrt{3} + b = 7\)</p>
+<p>Solve these simultaneously for \(a\) and \(b\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>When substituting into trig functions, always simplify the argument first: \(2 \times \dfrac{\pi}{12} = \dfrac{\pi}{6}\). This reduces the chance of calculator errors.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 4 ==================== -->
+<div class="question-card">
+<h2>Question 4</h2>
+<div class="marks">Maximum mark: 6 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Statistics — Discrete Probability Distributions, Sampling Methods</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>A probability distribution table is given for \(X\) (number of visits per week).</p>
+<p class="part-label">Part (a) — 2 marks</p>
+<p>Find \(a\) using the fact that all probabilities sum to 1.</p>
+<p class="part-label">Part (b) — 1 mark</p>
+<p>Write down the mode (the value with the highest probability).</p>
+<p class="part-label">Part (c) — 2 marks</p>
+<p>Find the mean: \(E(X) = \sum x \cdot P(X = x)\).</p>
+<p class="part-label">Part (d) — 1 mark</p>
+<p>Identify the sampling method (surveying first 50 customers). This is <strong>convenience sampling</strong>.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>\(\sum P(X = x) = 1\)</li>
+<li>\(E(X) = \sum x \cdot P(X = x)\)</li>
+<li>Mode = most likely value</li>
+<li>Types of sampling: random, systematic, stratified, quota, convenience</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Forgetting that probabilities must sum to 1.</li>
+<li>Confusing mean with mode.</li>
+<li>Not recognising "first 50 customers" as convenience sampling (some students say "systematic").</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review <strong>discrete probability distributions</strong> (how to find missing probabilities, mean, mode). Also memorise the 5 sampling methods and when each applies.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>Sampling methods:</strong></p>
+<ul>
+<li><strong>Convenience:</strong> Easiest people to reach (e.g. first 50 to arrive)</li>
+<li><strong>Systematic:</strong> Every \(k\)th person</li>
+<li><strong>Stratified:</strong> Proportional from subgroups</li>
+<li><strong>Quota:</strong> Set number from each subgroup</li>
+<li><strong>Simple random:</strong> Everyone equally likely</li>
+</ul>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>"First 50 customers to arrive" is the classic IB example of <strong>convenience sampling</strong>. This comes up frequently — memorise it.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 5 ==================== -->
+<div class="question-card">
+<h2>Question 5</h2>
+<div class="marks">Maximum mark: 5 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Algebra — Binomial Expansion, Finding Unknown Constants</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>In the expansion of \((2x + k)^{10}\), the coefficient of \(x^6\) is \(8.4 \times 10^6\). Find the possible values of \(k\) (where \(k \in \mathbb{Z}\)).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Binomial theorem: \(\binom{n}{r}(2x)^r(k)^{n-r}\)</li>
+<li>Identifying the correct term for \(x^6\)</li>
+<li>Solving for \(k\)</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Forgetting the coefficient 2 inside \((2x)^6\) — it contributes \(2^6 = 64\).</li>
+<li>Using the wrong \(r\) value — the \(x^6\) term has \(r = 6\), so the \(k\) term has power \(10 - 6 = 4\).</li>
+<li>Forgetting that \(k \in \mathbb{Z}\) means \(k\) could be negative, giving two possible values.</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review the <strong>binomial theorem</strong> from your formula booklet. The general term is:</p>
+\[\binom{n}{r} a^{n-r} b^r\]
+<p>Practise finding specific terms and coefficients in expansions.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>The term with \(x^6\): let the general term be \(\binom{10}{6}(2x)^6(k)^4\).</p>
+\[\binom{10}{6} \cdot 2^6 \cdot k^4 = 210 \times 64 \times k^4 = 13440\,k^4\]
+<p>Set equal to \(8.4 \times 10^6\):</p>
+\[13440\,k^4 = 8400000 \implies k^4 = 625 \implies k^2 = 25 \implies k = \pm 5\]
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>Always check whether the question restricts \(k\) to positive values or allows negative. When \(k^4 = 625\), both \(k = 5\) and \(k = -5\) work because even powers make the sign disappear.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 6 ==================== -->
+<div class="question-card">
+<h2>Question 6</h2>
+<div class="marks">Maximum mark: 8 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Statistics — Regression Lines, Normal Distribution</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Regression lines: \(F = 0.335A - 32.6\) and \(A = 2.89F + 99.3\). Heights are normally distributed with mean 163 and unknown σ.</p>
+<p class="part-label">Part (a) — 2 marks</p>
+<p>Estimate arm span for foot length 19.8 cm. Since we're predicting \(A\) from \(F\), use \(A = 2.89F + 99.3\).</p>
+<p class="part-label">Part (b) — 3 marks</p>
+<p>Find mean arm span and mean foot length. Both regression lines pass through \((\bar{A}, \bar{F})\) — solve the system.</p>
+<p class="part-label">Part (c) — 3 marks</p>
+<p>88% of heights are between 153 and 173. Use symmetry: since \(163 - 153 = 10 = 173 - 163\), find σ using the inverse normal.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Choosing the correct regression line for prediction</li>
+<li>Both regression lines pass through \((\bar{x}, \bar{y})\)</li>
+<li>Inverse normal calculations on GDC</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Using the wrong regression line: use \(A\) on \(F\) to predict \(A\) from \(F\), and \(F\) on \(A\) to predict \(F\) from \(A\).</li>
+<li>For part (b): not recognising that you can substitute one equation into the other.</li>
+<li>For part (c): forgetting that 88% is symmetric about the mean, so each tail has 6%.</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review <strong>regression lines</strong> — which line to use for which prediction. Also review the <strong>inverse normal distribution</strong> on your GDC.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a):</strong> \(A = 2.89(19.8) + 99.3 = 57.222 + 99.3 = 156.522 \approx 157\) cm.</p>
+<p><strong>(b):</strong> Both lines pass through \((\bar{A}, \bar{F})\). Substitute \(F = 0.335A - 32.6\) into \(A = 2.89F + 99.3\) and solve.</p>
+<p><strong>(c):</strong> \(P(153 &lt; H &lt; 173) = 0.88\). By symmetry: \(P(H &lt; 153) = 0.06\). On GDC: \(\text{invNorm}(0.06, 163, \sigma) = 153\). So \(\dfrac{153-163}{\sigma} = -1.555\ldots \implies \sigma \approx 6.43\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>When choosing regression lines: predict \(y\) → use "\(y\) on \(x\)" line. Predict \(x\) → use "\(x\) on \(y\)" line. The variable you're predicting is always on the left side of the equation.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 7 ==================== -->
+<div class="question-card">
+<h2>Question 7</h2>
+<div class="marks">Maximum mark: 15 — Section B</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Trigonometry &amp; Geometry — Non-Right Triangle Problems, Bearings, Angle of Depression</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>A lighthouse is 8 km East of a coastguard. A jet ski is on bearing 062° from the coastguard, 5.5 km away. It later breaks down at point B.</p>
+<p class="part-label">Part (a) — 4 marks</p>
+<p>Find JL (distance from jet ski to lighthouse). Use the <strong>cosine rule</strong>: you know CJ = 5.5, CL = 8, and the included angle (work it out from the bearing).</p>
+<p class="part-label">Part (b) — 3 marks</p>
+<p>From a 60 m lighthouse, angle of depression to B is 0.94°. Find BL using right-triangle trigonometry: \(\tan(0.94°) = \dfrac{60}{BL}\).</p>
+<p class="part-label">Part (c) — 2 marks</p>
+<p>Given bearing from B to L is 121°, find bearing from L to B. Add (or subtract) 180° to reverse the bearing.</p>
+<p class="part-label">Part (d) — 2 marks</p>
+<p>Find time for lighthouse boat (48 km/h) to reach B. Time = Distance / Speed.</p>
+<p class="part-label">Part (e) — 4 marks</p>
+<p>Determine which rescue boat (lighthouse at 48 km/h or coastguard at 55 km/h) reaches first. Find CB using the cosine or sine rule, then calculate both times.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Cosine rule: \(c^2 = a^2 + b^2 - 2ab\cos C\)</li>
+<li>Sine rule: \(\dfrac{a}{\sin A} = \dfrac{b}{\sin B}\)</li>
+<li>Bearings and angles</li>
+<li>Angle of depression → right-triangle trigonometry</li>
+<li>Speed = Distance / Time</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Incorrectly finding the angle at C between CJ and CL from the bearing.</li>
+<li>Confusing angle of depression with angle of elevation.</li>
+<li>Bearing of 062° means 62° clockwise from North. Since L is due East, the angle at C is \(90° - 62° = 28°\).</li>
+<li>Forgetting to convert units: the lighthouse is 60 <em>metres</em> but distances are in <em>kilometres</em>.</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review <strong>non-right triangle trigonometry</strong> (cosine and sine rules) and <strong>bearings</strong>. Practise drawing clear diagrams with North arrows. Also review the <strong>angle of depression</strong> concept.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a):</strong> Angle at C between CJ and CL: bearing to J is 062°, bearing to L is 090° (due East). So angle JCL = 90° - 62° = 28°.</p>
+\[JL^2 = 5.5^2 + 8^2 - 2(5.5)(8)\cos(28°) \implies JL \approx 4.15 \text{ km}\]
+<p><strong>(b):</strong> \(\tan(0.94°) = \dfrac{0.06}{BL} \implies BL = \dfrac{0.06}{\tan(0.94°)} \approx 3.66\) km. (Note: 60 m = 0.06 km!)</p>
+<p><strong>(c):</strong> Bearing from B to L is 121°, so bearing from L to B is \(121° + 180° = 301°\).</p>
+<p><strong>(d):</strong> Time \(= \dfrac{BL}{48}\) hours. Convert to minutes by multiplying by 60.</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>In bearing problems, always draw a clear North arrow at each point. The angle at the vertex is the difference between the relevant bearings. Convert all units to the same system before calculating.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 8 ==================== -->
+<div class="question-card">
+<h2>Question 8</h2>
+<div class="marks">Maximum mark: 15 — Section B</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Trigonometry &amp; Calculus — Sinusoidal Function Analysis, Tangent/Normal Lines, Area</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>\(f(x) = \dfrac{2}{\pi}\sin(3\pi x) + 2\), for \(0 \leq x \leq 2\). Line \(L_1\): \(x - 6y + 11 = 0\).</p>
+<p class="part-label">Part (a)(i) — 1 mark</p>
+<p>Write down the amplitude of \(f\). It's the coefficient in front of sine: \(\dfrac{2}{\pi}\).</p>
+<p class="part-label">Part (a)(ii) — 2 marks</p>
+<p>Find the period. Period \(= \dfrac{2\pi}{3\pi} = \dfrac{2}{3}\).</p>
+<p class="part-label">Part (b) — 3 marks</p>
+<p>Determine if \(P(1.63, 2.16)\) lies above, below, or on the graph. Calculate \(f(1.63)\) and compare.</p>
+<p class="part-label">Part (c) — 1 mark</p>
+<p>Find gradient of \(L_1\). Rearrange to \(y = mx + c\) form.</p>
+<p class="part-label">Part (d)(i) — 2 marks</p>
+<p>\(L_1\) is <strong>normal</strong> to the graph at \(A(1, 2)\). Find the gradient of \(L_2\) (the tangent), which is the negative reciprocal of the normal's gradient.</p>
+<p class="part-label">Part (d)(ii) — 1 mark</p>
+<p>Find the equation of \(L_2\).</p>
+<p class="part-label">Part (e) — 2 marks</p>
+<p>Find coordinates of \(B\), where \(L_1\) intersects \(f\) again (with \(x &gt; 1.5\)). Use GDC.</p>
+<p class="part-label">Part (f) — 3 marks</p>
+<p>Find the shaded area between the graph and \(L_1\) from \(A\) to \(B\). Use integration on GDC.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Amplitude and period of sinusoidal functions</li>
+<li>Normal and tangent line relationships: \(m_{\text{tangent}} \times m_{\text{normal}} = -1\)</li>
+<li>Using GDC to find intersections</li>
+<li>Area = \(\int_a^b |f(x) - g(x)|\,dx\)</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Period formula: for \(\sin(Bx)\), period \(= \dfrac{2\pi}{B}\), not \(\dfrac{2\pi}{B}\) with radians/degrees confusion.</li>
+<li>Confusing normal with tangent when finding gradients.</li>
+<li>In part (b): substituting wrong value or comparing incorrectly — if \(f(1.63) &gt; 2.16\), then \(P\) is below the graph.</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review <strong>sinusoidal functions</strong> (amplitude, period, vertical shift), <strong>tangent and normal lines</strong>, and how to compute <strong>area between curves</strong> using integration.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a)(i):</strong> Amplitude \(= \dfrac{2}{\pi}\).</p>
+<p><strong>(a)(ii):</strong> Period \(= \dfrac{2\pi}{3\pi} = \dfrac{2}{3}\).</p>
+<p><strong>(c):</strong> \(x - 6y + 11 = 0 \implies y = \dfrac{1}{6}x + \dfrac{11}{6}\). Gradient of \(L_1 = \dfrac{1}{6}\).</p>
+<p><strong>(d)(i):</strong> If \(L_1\) is the normal, gradient of tangent \(L_2 = -\dfrac{1}{1/6} = -6\).</p>
+<p><strong>(d)(ii):</strong> \(y - 2 = -6(x - 1) \implies y = -6x + 8\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>For "area between curves" on Paper 2, use your GDC's numerical integration. Set up the integral as \(\int_a^b |f(x) - L(x)|\,dx\) and let the calculator do the work.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== QUESTION 9 ==================== -->
+<div class="question-card">
+<h2>Question 9</h2>
+<div class="marks">Maximum mark: 16 — Section B</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Statistics — Binomial Distribution, Conditional Probability, Expected Value</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>A theme park with rides Daifong (37%) and Torbellino (61%). 1900 visitors on Saturday.</p>
+<p class="part-label">Part (a) — 2 marks</p>
+<p>State two conditions for a binomial distribution (fixed trials, independent, two outcomes, constant probability).</p>
+<p class="part-label">Part (b) — 2 marks</p>
+<p>Expected riders for Daifong: \(E(X) = np = 1900 \times 0.37\).</p>
+<p class="part-label">Part (c)(i) — 2 marks</p>
+<p>Find \(P(X = 712)\) using binomial distribution on GDC.</p>
+<p class="part-label">Part (c)(ii) — 2 marks</p>
+<p>Find \(P(684 \leq X \leq 712)\). Use cumulative binomial: \(P(X \leq 712) - P(X \leq 683)\).</p>
+<p class="part-label">Part (d) — 4 marks</p>
+<p>Conditional probability: \(P(X \leq 692 \mid 684 \leq X \leq 712) = \dfrac{P(684 \leq X \leq 692)}{P(684 \leq X \leq 712)}\).</p>
+<p class="part-label">Part (e) — 2 marks</p>
+<p>Probability of riding both: \(P(D \cap T) = P(D) \times P(T) = 0.37 \times 0.61\) (independent).</p>
+<p class="part-label">Part (f) — 2 marks</p>
+<p>Find \(n\) such that \(P(X \leq 500) \approx 0.693\) where \(X \sim B(n, 0.61)\). Use trial and error on GDC.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Binomial distribution: conditions, expected value, probability calculations</li>
+<li>GDC: binomPdf and binomCdf functions</li>
+<li>Conditional probability formula</li>
+<li>Independence: \(P(A \cap B) = P(A) \times P(B)\)</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>In part (c)(ii), using \(P(X \leq 712) - P(X \leq 684)\) instead of \(P(X \leq 683)\) — off by one!</li>
+<li>In part (d), not setting up the conditional probability formula correctly.</li>
+<li>For two conditions of binomial: "success/failure" alone is not enough — you need "constant probability" and "independent trials".</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review the <strong>binomial distribution</strong>: conditions, expected value \(E(X)=np\), and how to use binomCdf on your GDC. Also practise conditional probability with discrete distributions.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a):</strong> Two conditions: (1) Fixed number of independent trials; (2) Constant probability of success.</p>
+<p><strong>(b):</strong> \(E(X) = 1900 \times 0.37 = 703\).</p>
+<p><strong>(c)(ii):</strong> \(P(684 \leq X \leq 712) = P(X \leq 712) - P(X \leq 683)\). Use GDC: binomCdf(1900, 0.37, 712) − binomCdf(1900, 0.37, 683).</p>
+<p><strong>(e):</strong> \(P(\text{both}) = 0.37 \times 0.61 = 0.2257\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>For inclusive ranges like "between 684 and 712 inclusive", always use: \(P(X \leq 712) - P(X \leq 683)\). The "minus 1" on the lower bound is crucial — this is a very common source of lost marks.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== SUMMARY ==================== -->
+<div class="summary-card">
+<h2>📋 Revision Summary — SL Paper 2</h2>
+<table>
+<tr><th>Q</th><th>Topic</th><th>Key Concept</th><th>Marks</th></tr>
+<tr><td>1</td><td>Calculus</td><td>Increasing/decreasing, concavity (GDC)</td><td>6</td></tr>
+<tr><td>2</td><td>3D Geometry</td><td>3D distance, hemisphere surface area</td><td>5</td></tr>
+<tr><td>3</td><td>Trigonometry</td><td>Tangent function, period, parameters</td><td>4</td></tr>
+<tr><td>4</td><td>Statistics</td><td>Probability distributions, sampling methods</td><td>6</td></tr>
+<tr><td>5</td><td>Algebra</td><td>Binomial expansion, finding k</td><td>5</td></tr>
+<tr><td>6</td><td>Statistics</td><td>Regression lines, normal distribution</td><td>8</td></tr>
+<tr><td>7</td><td>Trigonometry</td><td>Bearings, cosine rule, angle of depression</td><td>15</td></tr>
+<tr><td>8</td><td>Trig + Calculus</td><td>Sinusoidal analysis, tangent/normal, area</td><td>15</td></tr>
+<tr><td>9</td><td>Statistics</td><td>Binomial distribution, conditional probability</td><td>16</td></tr>
+</table>
+<h3 style="margin-top:24px">✅ Self-Check Revision Checklist</h3>
+<ul class="checklist">
+<li>I can determine increasing/decreasing intervals using derivatives</li>
+<li>I can determine concavity using the second derivative</li>
+<li>I can calculate 3D distances and hemisphere surface areas</li>
+<li>I know the period formulas for sin, cos, AND tan</li>
+<li>I can identify all 5 sampling methods</li>
+<li>I can find specific terms in binomial expansions</li>
+<li>I know which regression line to use for predictions</li>
+<li>I can use inverse normal on my GDC</li>
+<li>I can apply the cosine rule in non-right triangles</li>
+<li>I understand the tangent–normal relationship (\(m_1 \times m_2 = -1\))</li>
+<li>I can calculate binomial probabilities and conditional probabilities on GDC</li>
+<li>I can find area between curves using integration on GDC</li>
+</ul>
+</div>
+</div>
+</body>
+</html>

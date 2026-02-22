@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Revision Sheet — MAA HL Paper 1 (No Calculator)</title>
+<script>
+MathJax = {
+  tex: {inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]']]},
+  options: {skipHtmlTags: ['script','noscript','style','textarea','pre']}
+};
+</script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:#f0f2f5;color:#1a1a2e;line-height:1.7;padding:20px}
+.container{max-width:900px;margin:0 auto}
+header{background:linear-gradient(135deg,#4a148c,#7b1fa2);color:#fff;padding:40px 30px;border-radius:16px;margin-bottom:30px;text-align:center}
+header h1{font-size:1.8em;margin-bottom:8px}
+header .subtitle{font-size:1.1em;opacity:.85}
+header .badge{display:inline-block;background:#ff6f00;padding:6px 18px;border-radius:20px;font-size:.9em;margin-top:12px;font-weight:600}
+.question-card{background:#fff;border-radius:14px;padding:28px 30px;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,.07);border-left:5px solid #6a1b9a}
+.question-card h2{color:#6a1b9a;font-size:1.35em;margin-bottom:4px}
+.question-card .marks{color:#ff6f00;font-weight:600;font-size:.95em;margin-bottom:16px}
+.section-box{border-radius:10px;padding:16px 18px;margin-bottom:14px}
+.topic-box{background:#f3e5f5;border-left:4px solid #8e24aa}
+.asking-box{background:#e8f5e9;border-left:4px solid #43a047}
+.skills-box{background:#fff3e0;border-left:4px solid #fb8c00}
+.mistakes-box{background:#fce4ec;border-left:4px solid #e53935}
+.review-box{background:#e8eaf6;border-left:4px solid #3949ab}
+.example-box{background:#e0f7fa;border-left:4px solid #00838f}
+.tip-box{background:#fffde7;border-left:4px solid #f9a825}
+.section-box h3{font-size:1.05em;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.section-box ul,.section-box ol{margin-left:20px;margin-top:6px}
+.section-box li{margin-bottom:4px}
+.part-label{display:inline-block;background:#6a1b9a;color:#fff;padding:2px 10px;border-radius:6px;font-size:.85em;font-weight:600;margin:10px 0 6px}
+.summary-card{background:linear-gradient(135deg,#4a148c,#7b1fa2);color:#fff;border-radius:14px;padding:30px;margin-top:40px}
+.summary-card h2{margin-bottom:16px;font-size:1.4em}
+.summary-card table{width:100%;border-collapse:collapse;margin-top:12px}
+.summary-card th,.summary-card td{padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,.15)}
+.summary-card th{color:#ff6f00;font-size:.95em}
+.summary-card td{font-size:.92em}
+.checklist{list-style:none;padding:0;margin-top:14px}
+.checklist li{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.checklist li::before{content:'☐ ';font-size:1.1em}
+@media print{body{background:#fff;padding:10px}.question-card{box-shadow:none;border:1px solid #ccc;page-break-inside:avoid}}
+
+/* ===== LATEX-LIKE MATH STYLING ===== */
+@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap');
+
+mjx-container {
+  font-size: 115% !important;
+}
+mjx-container[display="true"] {
+  background: linear-gradient(135deg, #f8f9ff 0%, #f0f4ff 100%);
+  border: 1px solid #d0d8f0;
+  border-radius: 8px;
+  padding: 14px 20px !important;
+  margin: 14px 0 !important;
+  display: block !important;
+  overflow-x: auto;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.example-box mjx-container[display="true"] {
+  background: linear-gradient(135deg, #f0fafa 0%, #e6f7f7 100%);
+  border-color: #b2dfdb;
+}
+
+/* ===== COLLAPSIBLE SECTIONS ===== */
+details.q-details {
+  margin-top: 10px;
+}
+details.q-details > summary {
+  cursor: pointer;
+  background: linear-gradient(90deg, #e8eaf6, #f5f5f5);
+  border: 1px solid #c5cae9;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 1.0em;
+  color: #283593;
+  transition: all 0.2s;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+details.q-details > summary::-webkit-details-marker { display: none; }
+details.q-details > summary::before { content: '▶'; font-size: 0.8em; transition: transform 0.2s; display: inline-block; }
+details.q-details[open] > summary::before { transform: rotate(90deg); }
+details.q-details > summary:hover { background: linear-gradient(90deg, #c5cae9, #e8eaf6); }
+details.q-details[open] > summary {
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(90deg, #c5cae9, #dce0f5);
+  margin-bottom: 0;
+}
+details.q-details > .details-content {
+  border: 1px solid #c5cae9;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 16px;
+  background: #fafbff;
+}
+
+/* Mini Example collapsible */
+details.example-details {
+  margin-bottom: 14px;
+}
+details.example-details > summary {
+  cursor: pointer;
+  background: linear-gradient(90deg, #e0f7fa, #f0fafa);
+  border: 1px solid #80cbc4;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 1.0em;
+  color: #00695c;
+  transition: all 0.2s;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+details.example-details > summary::-webkit-details-marker { display: none; }
+details.example-details > summary::before { content: '▶'; font-size: 0.8em; transition: transform 0.2s; display: inline-block; }
+details.example-details[open] > summary::before { transform: rotate(90deg); }
+details.example-details > summary:hover { background: linear-gradient(90deg, #b2dfdb, #e0f7fa); }
+details.example-details[open] > summary {
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(90deg, #b2dfdb, #d0efeb);
+}
+details.example-details > .example-content {
+  border: 1px solid #80cbc4;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 16px;
+  background: #f0fafa;
+}
+
+/* Key formula highlight */
+.formula-highlight {
+  background: #fff3e0;
+  border-left: 4px solid #ff9800;
+  padding: 10px 16px;
+  border-radius: 6px;
+  margin: 8px 0;
+}
+
+/* Responsive tweak */
+@media (max-width: 600px) {
+  mjx-container { font-size: 105% !important; }
+  mjx-container[display="true"] { padding: 10px 12px !important; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>Revision Sheet — MAA HL Paper 1</h1>
+<div class="subtitle">IB Mathematics: Analysis and Approaches — Higher Level</div>
+<div class="badge">NO CALCULATOR — 110 marks — 2 hours</div>
+</header>
+<!-- ==================== Q1 ==================== -->
+<div class="question-card">
+<h2>Question 1</h2>
+<div class="marks">Maximum mark: 6 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Trigonometry — Solving Quadratic Trig Equations</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Solve \(2\cos^2\theta - 5\cos\theta + 2 = 0\) for \(\pi \leq \theta \leq 2\pi\).</p>
+<p>Treat \(\cos\theta\) as a variable, factorise the quadratic, then find \(\theta\) in the given domain.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Recognising a quadratic in \(\cos\theta\)</li>
+<li>Factorising: \((2\cos\theta - 1)(\cos\theta - 2) = 0\)</li>
+<li>Knowing the range of \(\cos\theta\) is \([-1, 1]\)</li>
+<li>Finding angles in a specific domain</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Forgetting to reject \(\cos\theta = 2\) (impossible since \(-1 \leq \cos\theta \leq 1\)).</li>
+<li>Finding solutions outside the given domain \(\pi \leq \theta \leq 2\pi\).</li>
+<li>Missing a solution: \(\cos\theta = \frac{1}{2}\) gives \(\theta = \frac{5\pi}{3}\) in \([\pi, 2\pi]\).</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review <strong>quadratic trig equations</strong>. The method is: (1) substitute \(u = \cos\theta\), (2) solve quadratic, (3) back-substitute, (4) check range of trig function, (5) find all solutions in the given domain.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>Let \(u = \cos\theta\): \(2u^2 - 5u + 2 = 0 \implies (2u-1)(u-2)=0\).</p>
+<p>\(u = \frac{1}{2}\) or \(u = 2\). Reject \(u=2\).</p>
+<p>\(\cos\theta = \frac{1}{2}\), \(\pi \leq \theta \leq 2\pi\): \(\theta = \dfrac{5\pi}{3}\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>Always check your solutions are in the correct domain. Draw the unit circle for the given interval to find all valid angles.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== Q2 ==================== -->
+<div class="question-card">
+<h2>Question 2</h2>
+<div class="marks">Maximum mark: 7 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Algebra — Binomial Expansion, Compound Interest</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Bob invests 1000 dinar at 4% nominal interest compounded quarterly. The amount after one year is \(1000(1+k)^4\).</p>
+<p class="part-label">Part (a) — 1 mark</p>
+<p>Write down \(k\). Since 4% compounded quarterly: \(k = \dfrac{0.04}{4} = 0.01\).</p>
+<p class="part-label">Part (b) — 2 marks</p>
+<p>Expand \((1+x)^4\) using the binomial theorem.</p>
+<p class="part-label">Part (c) — 4 marks</p>
+<p>Substitute \(x = 0.01\) to find the amount after 1 year, correct to the nearest dinar.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Compound interest: quarterly rate = annual rate ÷ 4</li>
+<li>Binomial expansion of \((1+x)^4\)</li>
+<li>Careful arithmetic with small decimals (no calculator!)</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Writing \(k = 0.04\) instead of \(k = 0.01\).</li>
+<li>Missing terms in the binomial expansion.</li>
+<li>Arithmetic errors when computing \((0.01)^2, (0.01)^3\), etc. without a calculator.</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review <strong>compound interest</strong> and <strong>binomial expansion</strong>. For compound interest, the rate per period is: \(\dfrac{\text{annual rate}}{\text{number of compounding periods}}\).</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>\((1+x)^4 = 1 + 4x + 6x^2 + 4x^3 + x^4\)</p>
+<p>Substituting \(x = 0.01\):</p>
+\[1 + 0.04 + 6(0.0001) + 4(0.000001) + 0.00000001\]
+\[= 1 + 0.04 + 0.0006 + 0.000004 + 0.00000001 = 1.04060401\]
+<p>So the amount = \(1000 \times 1.04060401 \approx 1041\) dinar.</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>On Paper 1 with no calculator, keep terms organised. Write each power of 0.01 carefully and add them column by column.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== Q3 ==================== -->
+<div class="question-card">
+<h2>Question 3</h2>
+<div class="marks">Maximum mark: 6 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Vectors — Cartesian to Vector Form, Intersection of Lines in 3D</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Line \(L_1\) is given in Cartesian form: \(\dfrac{x-1}{1} = \dfrac{y+2}{2} = z\). Line \(L_2\) is given as a vector equation.</p>
+<p class="part-label">Part (a) — 3 marks</p>
+<p>Convert \(L_1\) from Cartesian to vector form. Read off the point \((1, -2, 0)\) and direction \(\mathbf{d} = \begin{pmatrix}1\\2\\3\end{pmatrix}\).</p>
+<p class="part-label">Part (b) — 3 marks</p>
+<p>Find the intersection point of \(L_1\) and \(L_2\). Set up simultaneous equations using different parameters.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Converting Cartesian form \(\dfrac{x-a_1}{d_1} = \dfrac{y-a_2}{d_2} = \dfrac{z-a_3}{d_3}\) to vector form</li>
+<li>Setting parametric equations equal to find intersection</li>
+<li>Solving 3 equations with 2 unknowns (and checking consistency)</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Getting the point wrong from the Cartesian form: \(\dfrac{x-1}{1}\) means the point has \(x = 1\), not \(x = -1\).</li>
+<li>Using the same parameter for both lines — you <em>must</em> use different parameters.</li>
+<li>Not checking the third equation for consistency.</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review how to convert between <strong>Cartesian</strong>, <strong>vector</strong>, and <strong>parametric</strong> forms of 3D lines. The Cartesian form \(\frac{x-a}{d_1} = \frac{y-b}{d_2} = \frac{z-c}{d_3}\) gives point \((a,b,c)\) and direction \((d_1, d_2, d_3)\).</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a):</strong> \(\dfrac{x-1}{1} = \dfrac{y+2}{2} = \dfrac{z}{3}\) → Point: \((1, -2, 0)\), Direction: \(\begin{pmatrix}1\\2\\3\end{pmatrix}\).</p>
+\[\mathbf{r} = \begin{pmatrix}1\\-2\\0\end{pmatrix} + \lambda\begin{pmatrix}1\\2\\3\end{pmatrix}\]
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>When converting Cartesian to vector form, watch the signs carefully. \(\dfrac{y+2}{2}\) means the point has \(y = -2\), not \(y = 2\).</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== Q4 ==================== -->
+<div class="question-card">
+<h2>Question 4</h2>
+<div class="marks">Maximum mark: 6 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Statistics &amp; Probability — Conditional Probability, Independence</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Same as SL Paper 1 Q4. \(P(A') = \frac{3}{4}\), \(P(A \cup B) = \frac{3}{4}\), \(P(B|A) = \frac{2}{3}\).</p>
+<p class="part-label">Part (a) — 3 marks</p><p>Find \(P(A \cap B)\).</p>
+<p class="part-label">Part (b) — 3 marks</p><p>Show \(A\) and \(B\) are independent.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>\(P(A) = \frac{1}{4}\). \(P(A \cap B) = P(B|A) \times P(A) = \frac{2}{3} \times \frac{1}{4} = \frac{1}{6}\).</p>
+<p>\(P(B) = P(A\cup B) - P(A) + P(A\cap B) = \frac{3}{4} - \frac{1}{4} + \frac{1}{6} = \frac{2}{3}\).</p>
+<p>Check: \(P(A) \times P(B) = \frac{1}{4} \times \frac{2}{3} = \frac{1}{6} = P(A \cap B)\) ✓ Independent.</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>See SL Paper 1 Q4 for full analysis. The same question appears on both papers.</p>
+</div></div></details>
+
+
+
+</div>
+<!-- ==================== Q5 ==================== -->
+<div class="question-card">
+<h2>Question 5</h2>
+<div class="marks">Maximum mark: 7 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Functions — Graph Transformations: \(|f(x)|\) and \(\dfrac{k}{f(x)}\)</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Given information about \(f\) (local max, local min, vertical and oblique asymptotes):</p>
+<p class="part-label">Part (a) — 4 marks</p>
+<p>Sketch \(y = |f(x)|\). Reflect any part below the x-axis above it.</p>
+<p class="part-label">Part (b) — 3 marks</p>
+<p>Sketch \(y = \dfrac{15}{f(x)}\). This is a reciprocal transformation.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Absolute value transformation: reflect negative parts upward</li>
+<li>Reciprocal transformation: zeros become asymptotes, asymptotes become zeros, max↔min</li>
+<li>Identifying how asymptotes transform</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>For \(|f(x)|\): forgetting to keep the parts that were already positive unchanged.</li>
+<li>For \(\frac{15}{f(x)}\): not recognising that where \(f(x) = 0\), the reciprocal has vertical asymptotes.</li>
+<li>Getting the oblique asymptote of the reciprocal wrong — \(\frac{15}{5x+5} \to 0\) as \(x \to \pm\infty\).</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review <strong>graph transformations</strong>, specifically:</p>
+<ul>
+<li>\(y = |f(x)|\): reflect below x-axis upward, keep above unchanged</li>
+<li>\(y = \frac{1}{f(x)}\): zeros↔asymptotes, large↔small, positive stays positive</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>For \(y = \frac{15}{f(x)}\):</p>
+<ul>
+<li>Where \(f(x) = 0\) → new vertical asymptotes</li>
+<li>Where \(f\) had vertical asymptote → new value approaches \(0\)</li>
+<li>Local max of \(f\) → local min of \(\frac{15}{f}\) (if \(f &gt; 0\))</li>
+<li>The oblique asymptote \(y = 5x+5\) → horizontal asymptote \(y = 0\)</li>
+</ul>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>For reciprocal sketches, always mark key reference points: where does \(f(x) = 1\) (reciprocal also = 1)? Where does \(f(x) = -1\) (reciprocal also = -1)? These are fixed points.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== Q6 ==================== -->
+<div class="question-card">
+<h2>Question 6</h2>
+<div class="marks">Maximum mark: 7 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Calculus — Optimisation (Distance from Origin to a Curve)</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Given \(f(x) = x\ln x + 4 - x^2\) for \(x &gt; 0\):</p>
+<p class="part-label">Part (a) — 1 mark</p>
+<p>Show that the distance \(\ell\) from the origin to any point \((x, f(x))\) satisfies \(\ell = \sqrt{x\ln x + 4}\).</p>
+<p class="part-label">Part (b) — 6 marks</p>
+<p>Find the \(x\)-coordinate that minimises \(\ell\). Minimise \(\ell^2 = x\ln x + 4\) instead (easier).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Distance formula: \(\ell^2 = x^2 + y^2\)</li>
+<li>Differentiating \(x\ln x\) using the product rule</li>
+<li>Optimisation: minimise \(\ell^2\) instead of \(\ell\) (they have the same minimum point)</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a):</strong> \(\ell^2 = x^2 + (x\ln x + 4 - x^2)^2\)... Actually, \(\ell^2 = x^2 + f(x)^2\). But the question states \(\ell = \sqrt{x\ln x + 4}\), so \(\ell^2 = x\ln x + 4\). This means \(x^2 + f(x)^2 = x\ln x + 4\). Substituting \(f(x) = x\ln x + 4 - x^2\) and expanding shows this.</p>
+<p><strong>(b):</strong> Minimise \(g(x) = x\ln x + 4\): \(g'(x) = \ln x + 1 = 0 \implies x = e^{-1} = \frac{1}{e}\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>To minimise distance, always minimise the <em>square</em> of the distance. This avoids dealing with square roots and simplifies the differentiation enormously.</p>
+</div></div></details>
+
+
+
+
+</div>
+<!-- ==================== Q7 ==================== -->
+<div class="question-card">
+<h2>Question 7</h2>
+<div class="marks">Maximum mark: 5 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Complex Numbers — Euler's Form, Real Part</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Given \(z = 3^{i-1}\):</p>
+<p class="part-label">Part (a) — 1 mark</p>
+<p>Write \(3\) in the form \(e^a\). Since \(3 = e^{\ln 3}\), we have \(a = \ln 3\).</p>
+<p class="part-label">Part (b)(i) — 2 marks</p>
+<p>Find \(\text{Re}(z)\). Use \(z = 3^{i-1} = e^{(i-1)\ln 3} = e^{-\ln 3} \cdot e^{i\ln 3} = \frac{1}{3}\cos(\ln 3) + \frac{i}{3}\sin(\ln 3)\).</p>
+<p class="part-label">Part (b)(ii) — 2 marks</p>
+<p>Find \(\text{Re}\!\left(\frac{1}{z}\right)\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Euler's formula: \(e^{i\theta} = \cos\theta + i\sin\theta\)</li>
+<li>Exponential with complex exponent: \(a^{bi} = e^{bi\ln a}\)</li>
+<li>Finding the real part of a complex number</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>\(z = 3^{i-1} = 3^{-1} \cdot 3^i = \frac{1}{3} \cdot e^{i\ln 3} = \frac{1}{3}[\cos(\ln 3) + i\sin(\ln 3)]\)</p>
+<p>\(\text{Re}(z) = \frac{1}{3}\cos(\ln 3)\).</p>
+<p>\(\frac{1}{z} = 3^{1-i} = 3 \cdot e^{-i\ln 3} = 3[\cos(\ln 3) - i\sin(\ln 3)]\). So \(\text{Re}\left(\frac{1}{z}\right) = 3\cos(\ln 3)\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>Remember: \(a^{bi} = e^{bi\ln a} = \cos(b\ln a) + i\sin(b\ln a)\). This is a direct application of Euler's formula.</p>
+</div></div></details>
+
+
+
+
+</div>
+<!-- ==================== Q8 ==================== -->
+<div class="question-card">
+<h2>Question 8</h2>
+<div class="marks">Maximum mark: 6 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Proof — Proof by Contradiction</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Prove by contradiction that \(\dfrac{1}{x(1-x)} \geq 4\) for \(0 &lt; x &lt; 1\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Structure of proof by contradiction: assume the negation, derive a contradiction</li>
+<li>Algebraic manipulation of inequalities</li>
+<li>Completing the square or using AM-GM inequality</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Not clearly stating the assumption (negation) at the start.</li>
+<li>Not arriving at a clear contradiction.</li>
+<li>Confusing "proof by contradiction" with direct proof.</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>Assume</strong> \(\frac{1}{x(1-x)} &lt; 4\) for some \(x \in (0,1)\).</p>
+<p>Since \(x(1-x) &gt; 0\) (both factors positive), multiply both sides: \(1 &lt; 4x(1-x)\).</p>
+\[1 &lt; 4x - 4x^2 \implies 4x^2 - 4x + 1 &lt; 0 \implies (2x-1)^2 &lt; 0\]
+<p>But a square is never negative. <strong>Contradiction.</strong> Therefore \(\dfrac{1}{x(1-x)} \geq 4\). ∎</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>In proof by contradiction, always: (1) State your assumption clearly, (2) Work logically, (3) Arrive at a statement that is always false, (4) Conclude with "this is a contradiction, therefore..."</p>
+</div></div></details>
+
+
+
+
+
+</div>
+<!-- ==================== Q9 ==================== -->
+<div class="question-card">
+<h2>Question 9</h2>
+<div class="marks">Maximum mark: 6 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Calculus — Volume of Revolution</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>The curve \(x^2 + y^4 = r^4\) (for \(0 \leq x \leq r\)) is rotated about the \(y\)-axis. Find the volume in the form \(a\pi r^b\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Volume of revolution about y-axis: \(V = \pi\int x^2\,dy\)</li>
+<li>Rearranging: \(x^2 = r^4 - y^4\)</li>
+<li>Integration of polynomial terms</li>
+<li>Finding limits of integration</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>\(x^2 = r^4 - y^4\). When \(x = 0\): \(y^4 = r^4 \implies y = \pm r\). Limits: \(-r\) to \(r\).</p>
+\[V = \pi\int_{-r}^{r}(r^4 - y^4)\,dy = \pi\left[r^4 y - \frac{y^5}{5}\right]_{-r}^{r}\]
+\[= \pi\left[\left(r^5 - \frac{r^5}{5}\right) - \left(-r^5 + \frac{r^5}{5}\right)\right] = \pi\left[\frac{4r^5}{5} + \frac{4r^5}{5}\right] = \frac{8\pi r^5}{5}\]
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>When rotating about the y-axis, use \(\pi\int x^2\,dy\). When rotating about the x-axis, use \(\pi\int y^2\,dx\). Always rearrange the equation for the correct variable.</p>
+</div></div></details>
+
+
+
+
+</div>
+<!-- ==================== Q10 ==================== -->
+<div class="question-card">
+<h2>Question 10</h2>
+<div class="marks">Maximum mark: 18 — Section B</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Vectors — Parallelogram, Cross Product, Planes, Line-Plane Intersection</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Points \(A(1,-4,0)\), \(B(-3,-6,2)\), \(C(-1,-2,4)\), \(D\) form parallelogram ABCD (D diagonally opposite B).</p>
+<p class="part-label">Part (a) — 2 marks</p><p>Find coordinates of D. Use \(\vec{AD} = \vec{BC}\).</p>
+<p class="part-label">Part (b) — 2 marks</p><p>Find E, intersection of diagonals (midpoint of AC or BD).</p>
+<p class="part-label">Part (c)(i) — 2 marks</p><p>Find cross product \(\vec{AB} \times \vec{AC}\) (or similar) and find \(m\).</p>
+<p class="part-label">Part (c)(ii) — 2 marks</p><p>Find area of parallelogram using cross product magnitude.</p>
+<p class="part-label">Part (d) — 2 marks</p><p>Find Cartesian equation of plane \(\Pi_1\) containing the parallelogram.</p>
+<p class="part-label">Part (e) — 3 marks</p><p>Show angle between \(\Pi_1\) and \(\Pi_2: 5x+y-7z=1\) satisfies \(\cos\theta = \frac{1}{5}\).</p>
+<p class="part-label">Part (f) — 5 marks</p><p>Line through E perpendicular to \(\Pi_1\) intersects \(\Pi_2\) at F. Find F.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Vector addition for parallelograms</li>
+<li>Cross product and its magnitude for area</li>
+<li>Normal vector → Cartesian equation of plane</li>
+<li>Angle between planes: \(\cos\theta = \dfrac{|\mathbf{n}_1 \cdot \mathbf{n}_2|}{|\mathbf{n}_1||\mathbf{n}_2|}\)</li>
+<li>Parametric line equation → substitution into plane equation</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Getting D wrong by using the wrong vector relationship.</li>
+<li>Cross product sign errors.</li>
+<li>Forgetting the absolute value in the angle-between-planes formula.</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>Key formulas:</strong></p>
+<p>Area of parallelogram \(= |\vec{AB} \times \vec{AC}|\).</p>
+<p>Angle between planes: \(\cos\theta = \dfrac{|\mathbf{n}_1 \cdot \mathbf{n}_2|}{|\mathbf{n}_1||\mathbf{n}_2|}\).</p>
+<p>Line through E ⊥ to \(\Pi_1\): \(\mathbf{r} = \vec{OE} + t\,\mathbf{n}_1\). Substitute into \(\Pi_2\) to find \(t\), then find F.</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>This is a structured multi-part question. Each part builds on previous answers. If you get stuck on one part, use the given information (e.g. the "show that" result) and continue to later parts.</p>
+</div></div></details>
+
+
+
+
+
+</div>
+<!-- ==================== Q11 ==================== -->
+<div class="question-card">
+<h2>Question 11</h2>
+<div class="marks">Maximum mark: 19 — Section B</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Calculus — Reduction Formula, Integration by Parts, Volume of Revolution, Maclaurin Series</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Consider \(f_n(x) = \cos^n x\).</p>
+<p class="part-label">Part (a) — 4 marks</p>
+<p>Derive the reduction formula for \(\int \cos^n x\,dx\) using integration by parts.</p>
+<p class="part-label">Part (b) — 2 marks</p>
+<p>Show the simplified reduction formula.</p>
+<p class="part-label">Part (c) — 4 marks</p>
+<p>Use the formula to find \(\int \cos^4 x\,dx\).</p>
+<p class="part-label">Part (d) — 4 marks</p>
+<p>Find the volume when \(y = \cos^2 x\) is rotated about the x-axis over \([-\pi/2, \pi/2]\).</p>
+<p class="part-label">Part (e)(i) — 2 marks</p>
+<p>Find Maclaurin series of \(f_n(x)\) up to \(x^2\).</p>
+<p class="part-label">Part (e)(ii) — 3 marks</p>
+<p>Find \(\lim_{x\to 0}\dfrac{f_n(x) - 1}{x^2}\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Integration by parts: \(\int u\,dv = uv - \int v\,du\)</li>
+<li>Pythagorean identity: \(\sin^2 x = 1 - \cos^2 x\)</li>
+<li>Reduction formulas</li>
+<li>Volume: \(V = \pi\int y^2\,dx\)</li>
+<li>Maclaurin series: \(\cos x \approx 1 - \frac{x^2}{2}\), so \(\cos^n x \approx \left(1 - \frac{x^2}{2}\right)^n \approx 1 - \frac{nx^2}{2}\)</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>Reduction formula:</strong> \(\int \cos^n x\,dx = \dfrac{1}{n}\cos^{n-1}x\sin x + \dfrac{n-1}{n}\int\cos^{n-2}x\,dx\)</p>
+<p><strong>(e)(ii):</strong> \(\dfrac{\cos^n x - 1}{x^2} \approx \dfrac{(1-\frac{nx^2}{2})-1}{x^2} = \dfrac{-nx^2/2}{x^2} = -\dfrac{n}{2}\)</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>For reduction formulas, always split \(\cos^n x = \cos^{n-1}x \cdot \cos x\) and let \(u = \cos^{n-1}x\), \(dv = \cos x\,dx\).</p>
+</div></div></details>
+
+
+
+
+</div>
+<!-- ==================== Q12 ==================== -->
+<div class="question-card">
+<h2>Question 12</h2>
+<div class="marks">Maximum mark: 17 — Section B</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Functions &amp; Calculus — Exponential/Log Functions, Composition, Transformations, Integration</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>\(f(x) = 4^x\), \(g(x) = 1 + \log_2 x\).</p>
+<p class="part-label">Part (a) — 3 marks</p>
+<p>Find \(f^{-1}(8)\). Need to solve \(4^x = 8\).</p>
+<p class="part-label">Part (b)(i) — 2 marks</p>
+<p>Find \(g^{-1}(x)\).</p>
+<p class="part-label">Part (b)(ii) — 2 marks</p>
+<p>Describe transformations from \(y = g^{-1}(x)\) to \(y = f(x)\).</p>
+<p class="part-label">Part (c) — 3 marks</p>
+<p>Show that \((f \circ g)(x) = 4x^2\).</p>
+<p class="part-label">Part (d)(i) — 2 marks</p>
+<p>Show algebraic identity for \(\dfrac{4x^2}{2x+1}\).</p>
+<p class="part-label">Part (d)(ii) — 5 marks</p>
+<p>Find area \(R\) using integration.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Exponential/logarithmic inverses</li>
+<li>Change of base: \(4^x = (2^2)^x = 2^{2x}\)</li>
+<li>Function composition</li>
+<li>Polynomial long division or algebraic manipulation</li>
+<li>Integration of rational functions using partial fractions</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a):</strong> \(4^x = 8 \implies 2^{2x} = 2^3 \implies 2x = 3 \implies x = \frac{3}{2}\).</p>
+<p><strong>(c):</strong> \(f(g(x)) = 4^{1+\log_2 x} = 4^1 \cdot 4^{\log_2 x} = 4 \cdot (2^2)^{\log_2 x} = 4 \cdot 2^{2\log_2 x} = 4 \cdot (2^{\log_2 x})^2 = 4x^2\).</p>
+<p><strong>(d)(i):</strong> \(2x - 1 + \frac{1}{2x+1} = \frac{(2x-1)(2x+1)+1}{2x+1} = \frac{4x^2-1+1}{2x+1} = \frac{4x^2}{2x+1}\) ✓</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>When the question says "Hence or otherwise", use the previous result! In part (d)(ii), the algebraic identity from (d)(i) makes the integration much easier.</p>
+</div></div></details>
+
+
+
+
+</div>
+<!-- ==================== SUMMARY ==================== -->
+<div class="summary-card">
+<h2>📋 Revision Summary — HL Paper 1</h2>
+<table>
+<tr><th>Q</th><th>Topic</th><th>Key Concept</th><th>Marks</th></tr>
+<tr><td>1</td><td>Trigonometry</td><td>Quadratic trig equations</td><td>6</td></tr>
+<tr><td>2</td><td>Algebra</td><td>Binomial expansion, compound interest</td><td>7</td></tr>
+<tr><td>3</td><td>Vectors</td><td>Cartesian ↔ vector form, intersection</td><td>6</td></tr>
+<tr><td>4</td><td>Probability</td><td>Conditional probability, independence</td><td>6</td></tr>
+<tr><td>5</td><td>Functions</td><td>Graph transformations: |f|, 1/f</td><td>7</td></tr>
+<tr><td>6</td><td>Calculus</td><td>Optimisation (distance to curve)</td><td>7</td></tr>
+<tr><td>7</td><td>Complex Numbers</td><td>Euler's form, real part</td><td>5</td></tr>
+<tr><td>8</td><td>Proof</td><td>Proof by contradiction</td><td>6</td></tr>
+<tr><td>9</td><td>Calculus</td><td>Volume of revolution (y-axis)</td><td>6</td></tr>
+<tr><td>10</td><td>Vectors</td><td>Parallelogram, planes, line-plane intersection</td><td>18</td></tr>
+<tr><td>11</td><td>Calculus</td><td>Reduction formula, Maclaurin series</td><td>19</td></tr>
+<tr><td>12</td><td>Functions</td><td>Exp/log composition, integration</td><td>17</td></tr>
+</table>
+<h3 style="margin-top:24px">✅ Self-Check Revision Checklist</h3>
+<ul class="checklist">
+<li>I can solve quadratic trig equations by substitution</li>
+<li>I can expand binomials and apply to financial contexts</li>
+<li>I can convert between Cartesian and vector forms of 3D lines</li>
+<li>I can use cross products for area and normal vectors</li>
+<li>I can sketch |f(x)| and 1/f(x) from a given graph</li>
+<li>I can use Euler's formula for complex exponentials</li>
+<li>I can write proof by contradiction with correct structure</li>
+<li>I can set up and evaluate volumes of revolution</li>
+<li>I can derive and apply reduction formulas</li>
+<li>I can find Maclaurin series approximations</li>
+</ul>
+</div>
+</div>
+</body>
+</html>

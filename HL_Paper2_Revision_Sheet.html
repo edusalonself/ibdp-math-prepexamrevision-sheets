@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Revision Sheet — MAA HL Paper 2 (Calculator)</title>
+<script>
+MathJax = {
+  tex: {inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]']]},
+  options: {skipHtmlTags: ['script','noscript','style','textarea','pre']}
+};
+</script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:#f0f2f5;color:#1a1a2e;line-height:1.7;padding:20px}
+.container{max-width:900px;margin:0 auto}
+header{background:linear-gradient(135deg,#b71c1c,#d32f2f);color:#fff;padding:40px 30px;border-radius:16px;margin-bottom:30px;text-align:center}
+header h1{font-size:1.8em;margin-bottom:8px}
+header .subtitle{font-size:1.1em;opacity:.85}
+header .badge{display:inline-block;background:#1565c0;padding:6px 18px;border-radius:20px;font-size:.9em;margin-top:12px;font-weight:600}
+.question-card{background:#fff;border-radius:14px;padding:28px 30px;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,.07);border-left:5px solid #c62828}
+.question-card h2{color:#c62828;font-size:1.35em;margin-bottom:4px}
+.question-card .marks{color:#1565c0;font-weight:600;font-size:.95em;margin-bottom:16px}
+.section-box{border-radius:10px;padding:16px 18px;margin-bottom:14px}
+.topic-box{background:#ffebee;border-left:4px solid #c62828}
+.asking-box{background:#e8f5e9;border-left:4px solid #43a047}
+.skills-box{background:#fff3e0;border-left:4px solid #fb8c00}
+.mistakes-box{background:#fce4ec;border-left:4px solid #e53935}
+.review-box{background:#e8eaf6;border-left:4px solid #3949ab}
+.example-box{background:#e0f7fa;border-left:4px solid #00838f}
+.tip-box{background:#fffde7;border-left:4px solid #f9a825}
+.section-box h3{font-size:1.05em;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.section-box ul,.section-box ol{margin-left:20px;margin-top:6px}
+.section-box li{margin-bottom:4px}
+.part-label{display:inline-block;background:#c62828;color:#fff;padding:2px 10px;border-radius:6px;font-size:.85em;font-weight:600;margin:10px 0 6px}
+.summary-card{background:linear-gradient(135deg,#b71c1c,#d32f2f);color:#fff;border-radius:14px;padding:30px;margin-top:40px}
+.summary-card h2{margin-bottom:16px;font-size:1.4em}
+.summary-card table{width:100%;border-collapse:collapse;margin-top:12px}
+.summary-card th,.summary-card td{padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,.15)}
+.summary-card th{color:#ffab40;font-size:.95em}
+.summary-card td{font-size:.92em}
+.checklist{list-style:none;padding:0;margin-top:14px}
+.checklist li{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.checklist li::before{content:'☐ ';font-size:1.1em}
+@media print{body{background:#fff;padding:10px}.question-card{box-shadow:none;border:1px solid #ccc;page-break-inside:avoid}}
+
+/* ===== LATEX-LIKE MATH STYLING ===== */
+@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap');
+
+mjx-container {
+  font-size: 115% !important;
+}
+mjx-container[display="true"] {
+  background: linear-gradient(135deg, #f8f9ff 0%, #f0f4ff 100%);
+  border: 1px solid #d0d8f0;
+  border-radius: 8px;
+  padding: 14px 20px !important;
+  margin: 14px 0 !important;
+  display: block !important;
+  overflow-x: auto;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.example-box mjx-container[display="true"] {
+  background: linear-gradient(135deg, #f0fafa 0%, #e6f7f7 100%);
+  border-color: #b2dfdb;
+}
+
+/* ===== COLLAPSIBLE SECTIONS ===== */
+details.q-details {
+  margin-top: 10px;
+}
+details.q-details > summary {
+  cursor: pointer;
+  background: linear-gradient(90deg, #e8eaf6, #f5f5f5);
+  border: 1px solid #c5cae9;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 1.0em;
+  color: #283593;
+  transition: all 0.2s;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+details.q-details > summary::-webkit-details-marker { display: none; }
+details.q-details > summary::before { content: '▶'; font-size: 0.8em; transition: transform 0.2s; display: inline-block; }
+details.q-details[open] > summary::before { transform: rotate(90deg); }
+details.q-details > summary:hover { background: linear-gradient(90deg, #c5cae9, #e8eaf6); }
+details.q-details[open] > summary {
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(90deg, #c5cae9, #dce0f5);
+  margin-bottom: 0;
+}
+details.q-details > .details-content {
+  border: 1px solid #c5cae9;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 16px;
+  background: #fafbff;
+}
+
+/* Mini Example collapsible */
+details.example-details {
+  margin-bottom: 14px;
+}
+details.example-details > summary {
+  cursor: pointer;
+  background: linear-gradient(90deg, #e0f7fa, #f0fafa);
+  border: 1px solid #80cbc4;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 1.0em;
+  color: #00695c;
+  transition: all 0.2s;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+details.example-details > summary::-webkit-details-marker { display: none; }
+details.example-details > summary::before { content: '▶'; font-size: 0.8em; transition: transform 0.2s; display: inline-block; }
+details.example-details[open] > summary::before { transform: rotate(90deg); }
+details.example-details > summary:hover { background: linear-gradient(90deg, #b2dfdb, #e0f7fa); }
+details.example-details[open] > summary {
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(90deg, #b2dfdb, #d0efeb);
+}
+details.example-details > .example-content {
+  border: 1px solid #80cbc4;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 16px;
+  background: #f0fafa;
+}
+
+/* Key formula highlight */
+.formula-highlight {
+  background: #fff3e0;
+  border-left: 4px solid #ff9800;
+  padding: 10px 16px;
+  border-radius: 6px;
+  margin: 8px 0;
+}
+
+/* Responsive tweak */
+@media (max-width: 600px) {
+  mjx-container { font-size: 105% !important; }
+  mjx-container[display="true"] { padding: 10px 12px !important; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>Revision Sheet — MAA HL Paper 2</h1>
+<div class="subtitle">IB Mathematics: Analysis and Approaches — Higher Level</div>
+<div class="badge">CALCULATOR ALLOWED — 110 marks — 2 hours</div>
+</header>
+<!-- ==================== Q1 ==================== -->
+<div class="question-card">
+<h2>Question 1</h2>
+<div class="marks">Maximum mark: 5 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Algebra — Factor Theorem &amp; Remainder Theorem</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Given \(f(x) = 2x^4 - 6x^3 + px^2 + qx - 2\) where \((x-1)\) is a factor and dividing by \((x-3)\) gives remainder \(-2\). Find \(p\) and \(q\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Factor theorem: if \((x-1)\) is a factor, then \(f(1) = 0\)</li>
+<li>Remainder theorem: when divided by \((x-3)\), remainder = \(f(3) = -2\)</li>
+<li>Solving simultaneous equations in \(p\) and \(q\)</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Mixing up factor theorem (\(f(a) = 0\)) and remainder theorem (\(f(a) = R\)).</li>
+<li>Arithmetic errors when substituting into quartic polynomials.</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>\(f(1) = 0\): \(2 - 6 + p + q - 2 = 0 \implies p + q = 6\) ...(1)</p>
+<p>\(f(3) = -2\): \(2(81) - 6(27) + 9p + 3q - 2 = -2 \implies 162 - 162 + 9p + 3q - 2 = -2 \implies 9p + 3q = 0\) ...(2)</p>
+<p>From (2): \(3p + q = 0\). With (1): \(p + q = 6\). Subtract: \(2p = -6 \implies p = -3, q = 9\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>Label your equations clearly when solving simultaneous equations — it makes your working easier to follow and earns method marks even if arithmetic goes wrong.</p>
+</div></div></details>
+
+
+
+
+
+</div>
+<!-- ==================== Q2 ==================== -->
+<div class="question-card">
+<h2>Question 2</h2>
+<div class="marks">Maximum mark: 6 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Geometry — Sector Area, Sector to Cone Construction</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>A sector with radius 19.5 cm and angle 210° is folded into a cone.</p>
+<p class="part-label">Part (a) — 3 marks</p>
+<p>Find the area of the sector. Use \(A = \frac{1}{2}r^2\theta\) (convert to radians first).</p>
+<p class="part-label">Part (b) — 3 marks</p>
+<p>Find the radius of the cone. The arc length of the sector becomes the circumference of the cone's base.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Converting degrees to radians: \(\theta = 210° \times \frac{\pi}{180}\)</li>
+<li>Sector area: \(A = \frac{1}{2}r^2\theta\)</li>
+<li>Arc length: \(s = r\theta\)</li>
+<li>Key relationship: arc length of sector = circumference of cone base: \(r\theta = 2\pi R\)</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a):</strong> \(\theta = 210° = \frac{7\pi}{6}\) rad. Area \(= \frac{1}{2}(19.5)^2 \times \frac{7\pi}{6} \approx 697\) cm².</p>
+<p><strong>(b):</strong> Arc length \(= 19.5 \times \frac{7\pi}{6}\). This equals \(2\pi R\): \(R = \frac{19.5 \times 7\pi/6}{2\pi} = \frac{19.5 \times 7}{12} = \frac{136.5}{12} = 11.375\) cm.</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>Sector-to-cone problems always use: <strong>slant height of cone = radius of sector</strong>, and <strong>arc length of sector = circumference of cone base</strong>.</p>
+</div></div></details>
+
+
+
+
+</div>
+<!-- ==================== Q3 ==================== -->
+<div class="question-card">
+<h2>Question 3</h2>
+<div class="marks">Maximum mark: 6 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Statistics — Discrete Probability Distributions, Sampling Methods</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Same as SL Paper 2 Q4. Probability distribution table, find \(a\), mode, mean, and identify sampling method.</p>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>See SL Paper 2 Q4 for full analysis. Key: probabilities sum to 1, mode = highest probability, mean = \(\sum x \cdot P(X=x)\), first 50 customers = convenience sampling.</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>"First 50 customers to arrive" = <strong>convenience sampling</strong>. This is a frequently tested IB concept.</p>
+</div></div></details>
+
+
+
+</div>
+<!-- ==================== Q4 ==================== -->
+<div class="question-card">
+<h2>Question 4</h2>
+<div class="marks">Maximum mark: 6 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Calculus — Differentiation of Trigonometric Functions, Tangent Lines</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>\(h(x) = 15\cos\!\left(\dfrac{\pi x}{50}\right) + 15\), \(0 \leq x \leq 50\).</p>
+<p class="part-label">Part (a) — 3 marks</p>
+<p>Find the gradient of the tangent at \((k, h(k))\). Differentiate \(h(x)\).</p>
+<p class="part-label">Part (b) — 3 marks</p>
+<p>Find \(k\) when the angle between the tangent and the x-axis is \(\frac{\pi}{8}\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Chain rule: \(\frac{d}{dx}\cos(ax) = -a\sin(ax)\)</li>
+<li>Relationship: \(\tan(\text{angle}) = \text{gradient}\)</li>
+<li>Solving trig equations on GDC</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>\(h'(x) = -15 \cdot \frac{\pi}{50}\sin\!\left(\frac{\pi x}{50}\right) = -\frac{3\pi}{10}\sin\!\left(\frac{\pi x}{50}\right)\)</p>
+<p>For angle \(\frac{\pi}{8}\): \(\tan\frac{\pi}{8} = h'(k)\). So \(-\frac{3\pi}{10}\sin\left(\frac{\pi k}{50}\right) = \tan\frac{\pi}{8}\).</p>
+<p>Note: the tangent could also have a negative gradient, so consider both \(\pm\tan\frac{\pi}{8}\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>The angle between a line and the x-axis is related to gradient by \(m = \tan\theta\). But be careful — the question might mean the <em>acute</em> angle, which means both positive and negative gradients are possible.</p>
+</div></div></details>
+
+
+
+
+</div>
+<!-- ==================== Q5 ==================== -->
+<div class="question-card">
+<h2>Question 5</h2>
+<div class="marks">Maximum mark: 7 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Calculus — Kinematics (Velocity, Distance, Acceleration)</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Velocity: \(v(t) = e^{-\sin t}\cos(2t)\) for \(0 \leq t \leq 5\).</p>
+<p class="part-label">Part (a) — 2 marks</p>
+<p>Find the maximum speed. Graph \(|v(t)|\) on GDC and find the maximum.</p>
+<p class="part-label">Part (b) — 2 marks</p>
+<p>Find total distance: \(\int_0^5 |v(t)|\,dt\) on GDC.</p>
+<p class="part-label">Part (c) — 3 marks</p>
+<p>Find acceleration when P changes direction for the second time. Find where \(v(t) = 0\) (second zero), then find \(v'(t)\) at that point.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Speed = \(|v(t)|\), distance = \(\int|v(t)|\,dt\)</li>
+<li>Direction change ⟹ \(v(t) = 0\)</li>
+<li>Acceleration = \(v'(t)\)</li>
+<li>Using GDC for all numerical calculations</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Confusing speed with velocity — speed is always positive.</li>
+<li>Confusing displacement with distance — distance uses \(|v(t)|\).</li>
+<li>Finding the wrong zero of \(v(t)\) — question asks for the <em>second</em> time.</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>Key formulas:</strong></p>
+<ul>
+<li>Speed = \(|v(t)|\)</li>
+<li>Distance = \(\int_a^b |v(t)|\,dt\)</li>
+<li>Acceleration = \(\frac{dv}{dt}\) — use numerical derivative on GDC at the required point</li>
+</ul>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>On Paper 2, use your GDC's graph and numerical tools for kinematics. Graph \(v(t)\), find zeros for direction changes, use the absolute value integral for distance.</p>
+</div></div></details>
+
+
+
+
+
+</div>
+<!-- ==================== Q6 ==================== -->
+<div class="question-card">
+<h2>Question 6</h2>
+<div class="marks">Maximum mark: 5 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Vectors — 3D Position, Speed, Angle of Descent</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Helicopter at \((10, 3, 0.5)\) at 09:00, flying at constant height. Position given by a vector equation.</p>
+<p class="part-label">Part (a) — 2 marks</p>
+<p>Find the speed. Speed = magnitude of the direction/velocity vector.</p>
+<p class="part-label">Part (b) — 3 marks</p>
+<p>At 10:00, helicopter descends at 16 km/h vertically. Find angle of descent \(\beta\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Speed = magnitude of velocity vector</li>
+<li>Combining horizontal and vertical velocity components</li>
+<li>\(\tan\beta = \frac{\text{vertical speed}}{\text{horizontal speed}}\)</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>If the horizontal velocity vector is \(\begin{pmatrix}a\\b\\0\end{pmatrix}\), horizontal speed = \(\sqrt{a^2+b^2}\).</p>
+<p>Descent adds vertical component: new velocity = \(\begin{pmatrix}a\\b\\-16\end{pmatrix}\).</p>
+<p>\(\tan\beta = \frac{16}{\sqrt{a^2+b^2}}\), solve for \(\beta\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>The angle of descent is the angle between the actual direction of travel and the horizontal plane. Use \(\tan\) with vertical over horizontal.</p>
+</div></div></details>
+
+
+
+
+</div>
+<!-- ==================== Q7 ==================== -->
+<div class="question-card">
+<h2>Question 7</h2>
+<div class="marks">Maximum mark: 7 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Sequences &amp; Series — Geometric and Arithmetic Sequences</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Geometric sequence: \(u_1 = 80\), \(u_4 = 0.74088\).</p>
+<p class="part-label">Part (a) — 3 marks</p>
+<p>Find the second term. First find \(r\) from \(u_4 = u_1 r^3\), then \(u_2 = u_1 r\).</p>
+<p class="part-label">Part (b) — 4 marks</p>
+<p>First two terms of the geometric (80 and \(u_2\)) are also the 1st and 11th terms of an arithmetic sequence. Find the greatest value of \(S_n\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Geometric: \(u_n = u_1 r^{n-1}\)</li>
+<li>Arithmetic: \(u_n = u_1 + (n-1)d\)</li>
+<li>\(S_n = \frac{n}{2}(2u_1 + (n-1)d)\)</li>
+<li>Finding maximum of \(S_n\) — occurs when terms change from positive to negative</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>\(r^3 = \frac{0.74088}{80} = 0.009261 \implies r = \sqrt[3]{0.009261} = 0.2106\). \(u_2 = 80 \times 0.2106 \approx 16.85\).</p>
+<p>Wait — let me recalculate. \(r^3 = 0.74088/80 = 0.0092610\). \(r = 0.2106\)... Actually \(0.2106^3 \approx 0.00934\). Let me try: \(0.74088/80 = 0.009261\). Cube root: \(0.009261^{1/3} \approx 0.2103\). Hmm, or check if it's a cleaner number. \(0.2106^3 \approx 0.00934\). Try \(r = 0.21\): \(0.21^3 = 0.009261\). Yes! \(r = 0.21\).</p>
+<p>\(u_2 = 80 \times 0.21 = 16.8\).</p>
+<p>For the arithmetic sequence: \(u_1 = 80\), \(u_{11} = 16.8\). \(d = \frac{16.8-80}{10} = -6.32\).</p>
+<p>Max \(S_n\) occurs around when \(u_n\) changes sign: \(80 + (n-1)(-6.32) &gt; 0 \implies n &lt; 13.66\). So check \(S_{13}\) and \(S_{14}\) on GDC.</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>For "greatest \(S_n\)" with a negative common difference, find where the terms change from positive to negative. The sum is maximised at the last positive term.</p>
+</div></div></details>
+
+
+
+
+</div>
+<!-- ==================== Q8 ==================== -->
+<div class="question-card">
+<h2>Question 8</h2>
+<div class="marks">Maximum mark: 5 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Combinatorics — Problem Solving with Combinations</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>A class plays tic-tac-toe: every student plays every other student <em>twice</em>. Stephen left after 7 games. Total games = 513. Find the original number of students.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Combinations: \(\binom{n}{2}\) ways to choose 2 people</li>
+<li>Setting up equations with constraints</li>
+<li>Trial and error or solving quadratics</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>Without Stephen: \((n-1)\) students, each pair plays twice: \(2\binom{n-1}{2}\) games.</p>
+<p>Plus Stephen's 7 games: \(2\binom{n-1}{2} + 7 = 513\).</p>
+\[2 \cdot \frac{(n-1)(n-2)}{2} + 7 = 513 \implies (n-1)(n-2) = 506\]
+<p>Solve: \(n^2 - 3n + 2 = 506 \implies n^2 - 3n - 504 = 0 \implies (n-24)(n+21) = 0\). So \(n = 24\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>For counting problems, break the situation into cases. Here: "all games not involving Stephen" + "Stephen's games" = total.</p>
+</div></div></details>
+
+
+
+
+</div>
+<!-- ==================== Q9 ==================== -->
+<div class="question-card">
+<h2>Question 9</h2>
+<div class="marks">Maximum mark: 6 — Section A</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Algebra — Extended Binomial Expansion (Negative/Fractional Exponents)</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>In the expansion of \(\dfrac{1+6}{(q-x)^2}\) (interpreted as expanding \((q-x)^{-2}\) multiplied by some expression), the coefficient of \(x\) is 5120. Find \(q\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Generalised binomial expansion for negative exponents: \((1+u)^n = 1 + nu + \frac{n(n-1)}{2!}u^2 + \ldots\)</li>
+<li>Extracting coefficients from the expansion</li>
+<li>Factoring out constants: \((q-x)^{-2} = q^{-2}\left(1-\frac{x}{q}\right)^{-2}\)</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>General approach:</strong> Write \((q-x)^{-2} = q^{-2}\left(1 - \frac{x}{q}\right)^{-2}\).</p>
+<p>Expand: \(\left(1 - \frac{x}{q}\right)^{-2} = 1 + 2\cdot\frac{x}{q} + 3\cdot\frac{x^2}{q^2} + \ldots\)</p>
+<p>Find the coefficient of \(x\) in the full expression and set equal to 5120. Solve for \(q\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>For extended binomial expansion (HL only), always factor out so you have \((1 + u)^n\) form first. Remember: it's only valid when \(|u| &lt; 1\).</p>
+</div></div></details>
+
+
+
+
+</div>
+<!-- ==================== Q10 ==================== -->
+<div class="question-card">
+<h2>Question 10</h2>
+<div class="marks">Maximum mark: 19 — Section B</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Statistics — Probability Density Functions, Expected Value, Variance</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Marathon times \(T\) with PDF \(f\), defined piecewise on \([2.25, 7.5]\), with max at \(t = 4.5\).</p>
+<p class="part-label">Part (a)(i) — 1 mark</p>
+<p>Find \(\int_{2.25}^{4.5} f(t)\,dt\). Since the max is at 4.5 and the distribution is skewed, this is greater than 0.5.</p>
+<p class="part-label">Part (a)(ii) — 1 mark</p>
+<p>Write down the mode. Mode = 4.5 (where PDF is maximum).</p>
+<p class="part-label">Part (a)(iii) — 2 marks</p>
+<p>Compare mode and median — determine which is greater.</p>
+<p class="part-label">Part (b) — 2 marks</p>
+<p>Find \(P(T \leq 3.5)\) — probability of being a fast runner.</p>
+<p class="part-label">Part (c) — 3 marks</p>
+<p>Conditional probability: fast runner finishing in ≤ 3 hours.</p>
+<p class="part-label">Part (d) — 3 marks</p>
+<p>Find the lower quartile of \(T\).</p>
+<p class="part-label">Part (e) — 5 marks</p>
+<p>Convert to scores: \(P = a - bt\), with \(E(P) = 100\) and max score 150. Find \(a, b\).</p>
+<p class="part-label">Part (f) — 2 marks</p>
+<p>Find \(\text{Var}(P)\) given \(\text{Var}(T) = 0.906\). Use \(\text{Var}(aX+b) = a^2\text{Var}(X)\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Properties of PDF: \(\int f(t)\,dt = 1\)</li>
+<li>Mode = value where PDF is maximum</li>
+<li>Median vs mode in skewed distributions</li>
+<li>Linear transformation of random variables: \(E(aX+b) = aE(X)+b\), \(\text{Var}(aX+b) = a^2\text{Var}(X)\)</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(e):</strong> Max time \(t = 2.25\) gives max score: \(a - 2.25b = 150\).</p>
+<p>\(E(P) = a - bE(T) = a - 4.723b = 100\).</p>
+<p>Two equations, two unknowns → solve for \(a\) and \(b\).</p>
+<p><strong>(f):</strong> \(\text{Var}(P) = \text{Var}(a - bT) = b^2\text{Var}(T) = b^2 \times 0.906\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>For linear transformations: adding/subtracting a constant does NOT change variance. Only the multiplier matters: \(\text{Var}(aX + b) = a^2 \text{Var}(X)\).</p>
+</div></div></details>
+
+
+
+
+</div>
+<!-- ==================== Q11 ==================== -->
+<div class="question-card">
+<h2>Question 11</h2>
+<div class="marks">Maximum mark: 17 — Section B</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Statistics — Normal Distribution, Binomial, Simultaneous Normal Equations</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>Apple weights \(W \sim N(175, 8^2)\). Premium: 170–185 g.</p>
+<p class="part-label">Part (a) — 2 marks</p><p>Find \(P(W &lt; 170)\).</p>
+<p class="part-label">Part (b) — 2 marks</p><p>Find \(w\) where \(P(W &gt; w) = 0.20\).</p>
+<p class="part-label">Part (c) — 2 marks</p><p>Find percentage of premium apples: \(P(170 &lt; W &lt; 185)\).</p>
+<p class="part-label">Part (d) — 3 marks</p><p>Box of 40: \(P(\text{at least 30 premium})\). Use binomial with \(n=40\), \(p = P(\text{premium})\).</p>
+<p class="part-label">Part (e) — 2 marks</p><p>10 boxes: \(P(\text{exactly 4 have} \geq 30 \text{premium})\). Binomial again.</p>
+<p class="part-label">Part (f) — 6 marks</p><p>Neighbouring orchard: \(M \sim N(\mu, \sigma^2)\), 82% premium, \(P(M&lt;170) = 2P(M&gt;185)\). Find \(\mu\).</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Normal distribution calculations on GDC</li>
+<li>Inverse normal for finding boundaries</li>
+<li>Binomial distribution for "at least k out of n"</li>
+<li>Setting up simultaneous equations using z-scores</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(f):</strong> Let \(P(M &lt; 170) = p_1\) and \(P(M &gt; 185) = p_2\). Given: \(p_1 = 2p_2\) and \(p_1 + p_2 + 0.82 = 1\).</p>
+<p>So \(2p_2 + p_2 = 0.18 \implies p_2 = 0.06\), \(p_1 = 0.12\).</p>
+<p>Using z-scores: \(\frac{170-\mu}{\sigma}\) and \(\frac{185-\mu}{\sigma}\) correspond to \(p_1 = 0.12\) and \(1 - p_2 = 0.94\). Solve simultaneously for \(\mu\) and \(\sigma\).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>When a normal distribution problem has two unknowns (\(\mu\) and \(\sigma\)), you need two equations. Use inverse normal on GDC to find z-values, then set up and solve the system.</p>
+</div></div></details>
+
+
+
+
+</div>
+<!-- ==================== Q12 ==================== -->
+<div class="question-card">
+<h2>Question 12</h2>
+<div class="marks">Maximum mark: 21 — Section B</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Calculus — Integration by Parts, Differential Equations, Particular Solutions</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p class="part-label">Part (a) — 6 marks</p>
+<p>Find \(\int (x^2 - 5)e^x\,dx\) using integration by parts (twice).</p>
+<p class="part-label">Part (b) — 4 marks</p>
+<p>Solve \(\frac{dy}{dx} = x^2 - y - 5\). This is a first-order linear ODE. Show the solution is \(y = x^2 - 2x - 3 + Ce^{-x}\).</p>
+<p class="part-label">Part (c) — 5 marks</p>
+<p>Sketch the particular solution through \((-3, 2)\), labelling local max/min.</p>
+<p class="part-label">Part (d) — 6 marks</p>
+<p>Show all tangents at \(x = -3\) (for different solutions) intersect at a common point.</p>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Integration by parts (repeated): \(\int u\,dv = uv - \int v\,du\)</li>
+<li>First-order linear ODE: \(\frac{dy}{dx} + y = Q(x)\), integrating factor \(e^x\)</li>
+<li>Particular solutions with initial conditions</li>
+<li>Sketching solution curves on GDC</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p><strong>(a):</strong> \(\int (x^2-5)e^x\,dx\). Let \(u = x^2-5\), \(dv = e^x dx\):</p>
+\[= (x^2-5)e^x - \int 2xe^x\,dx = (x^2-5)e^x - [2xe^x - 2e^x] + C\]
+\[= (x^2 - 2x - 3)e^x + C\]
+<p><strong>(b):</strong> Rewrite: \(\frac{dy}{dx} + y = x^2 - 5\). Integrating factor: \(e^x\).</p>
+\[\frac{d}{dx}(ye^x) = (x^2-5)e^x \implies ye^x = (x^2-2x-3)e^x + C\]
+\[y = x^2 - 2x - 3 + Ce^{-x}\]
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>When the question says "by solving the differential equation, show that...", you must show the full method (integrating factor). The given answer is a check — if you don't get it, look for errors in your integration by parts.</p>
+</div></div></details>
+
+
+
+
+</div>
+<!-- ==================== SUMMARY ==================== -->
+<div class="summary-card">
+<h2>📋 Revision Summary — HL Paper 2</h2>
+<table>
+<tr><th>Q</th><th>Topic</th><th>Key Concept</th><th>Marks</th></tr>
+<tr><td>1</td><td>Algebra</td><td>Factor &amp; remainder theorems</td><td>5</td></tr>
+<tr><td>2</td><td>Geometry</td><td>Sector area, sector→cone</td><td>6</td></tr>
+<tr><td>3</td><td>Statistics</td><td>Probability distributions, sampling</td><td>6</td></tr>
+<tr><td>4</td><td>Calculus</td><td>Trig differentiation, tangent angle</td><td>6</td></tr>
+<tr><td>5</td><td>Calculus</td><td>Kinematics (velocity, distance, acceleration)</td><td>7</td></tr>
+<tr><td>6</td><td>Vectors</td><td>3D velocity, angle of descent</td><td>5</td></tr>
+<tr><td>7</td><td>Sequences</td><td>Geometric + arithmetic sequences</td><td>7</td></tr>
+<tr><td>8</td><td>Counting</td><td>Combinatorics (tic-tac-toe)</td><td>5</td></tr>
+<tr><td>9</td><td>Algebra</td><td>Extended binomial expansion</td><td>6</td></tr>
+<tr><td>10</td><td>Statistics</td><td>PDF, expected value, variance</td><td>19</td></tr>
+<tr><td>11</td><td>Statistics</td><td>Normal distribution, binomial</td><td>17</td></tr>
+<tr><td>12</td><td>Calculus</td><td>Integration by parts, differential equations</td><td>21</td></tr>
+</table>
+<h3 style="margin-top:24px">✅ Self-Check Revision Checklist</h3>
+<ul class="checklist">
+<li>I can apply the factor theorem and remainder theorem</li>
+<li>I can convert sectors to cones and find the cone's radius</li>
+<li>I can solve kinematics problems using GDC (speed, distance, acceleration)</li>
+<li>I can combine geometric and arithmetic sequences</li>
+<li>I can set up and solve combinatorics problems</li>
+<li>I can use extended binomial expansion for negative exponents</li>
+<li>I can work with PDFs: integrate, find probabilities, expected value</li>
+<li>I can solve normal distribution problems with two unknowns</li>
+<li>I can apply integration by parts repeatedly</li>
+<li>I can solve first-order linear differential equations using integrating factor</li>
+</ul>
+</div>
+</div>
+</body>
+</html>

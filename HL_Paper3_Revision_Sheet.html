@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Revision Sheet — MAA HL Paper 3 (Investigation)</title>
+<script>
+MathJax = {
+  tex: {inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]']]},
+  options: {skipHtmlTags: ['script','noscript','style','textarea','pre']}
+};
+</script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:#f0f2f5;color:#1a1a2e;line-height:1.7;padding:20px}
+.container{max-width:900px;margin:0 auto}
+header{background:linear-gradient(135deg,#1b5e20,#388e3c);color:#fff;padding:40px 30px;border-radius:16px;margin-bottom:30px;text-align:center}
+header h1{font-size:1.8em;margin-bottom:8px}
+header .subtitle{font-size:1.1em;opacity:.85}
+header .badge{display:inline-block;background:#ff6f00;padding:6px 18px;border-radius:20px;font-size:.9em;margin-top:12px;font-weight:600}
+.question-card{background:#fff;border-radius:14px;padding:28px 30px;margin-bottom:24px;box-shadow:0 2px 12px rgba(0,0,0,.07);border-left:5px solid #2e7d32}
+.question-card h2{color:#2e7d32;font-size:1.35em;margin-bottom:4px}
+.question-card .marks{color:#ff6f00;font-weight:600;font-size:.95em;margin-bottom:16px}
+.section-box{border-radius:10px;padding:16px 18px;margin-bottom:14px}
+.topic-box{background:#e8f5e9;border-left:4px solid #2e7d32}
+.asking-box{background:#e3f2fd;border-left:4px solid #1565c0}
+.skills-box{background:#fff3e0;border-left:4px solid #fb8c00}
+.mistakes-box{background:#fce4ec;border-left:4px solid #e53935}
+.review-box{background:#f3e5f5;border-left:4px solid #8e24aa}
+.example-box{background:#e0f7fa;border-left:4px solid #00838f}
+.tip-box{background:#fffde7;border-left:4px solid #f9a825}
+.section-box h3{font-size:1.05em;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.section-box ul,.section-box ol{margin-left:20px;margin-top:6px}
+.section-box li{margin-bottom:4px}
+.part-label{display:inline-block;background:#2e7d32;color:#fff;padding:2px 10px;border-radius:6px;font-size:.85em;font-weight:600;margin:10px 0 6px}
+.info-box{background:#fff9c4;border:2px solid #f9a825;border-radius:12px;padding:20px;margin-bottom:24px}
+.info-box h3{color:#f57f17;margin-bottom:8px}
+.summary-card{background:linear-gradient(135deg,#1b5e20,#388e3c);color:#fff;border-radius:14px;padding:30px;margin-top:40px}
+.summary-card h2{margin-bottom:16px;font-size:1.4em}
+.checklist{list-style:none;padding:0;margin-top:14px}
+.checklist li{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.checklist li::before{content:'☐ ';font-size:1.1em}
+@media print{body{background:#fff;padding:10px}.question-card{box-shadow:none;border:1px solid #ccc;page-break-inside:avoid}}
+
+/* ===== LATEX-LIKE MATH STYLING ===== */
+@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap');
+
+mjx-container {
+  font-size: 115% !important;
+}
+mjx-container[display="true"] {
+  background: linear-gradient(135deg, #f8f9ff 0%, #f0f4ff 100%);
+  border: 1px solid #d0d8f0;
+  border-radius: 8px;
+  padding: 14px 20px !important;
+  margin: 14px 0 !important;
+  display: block !important;
+  overflow-x: auto;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.example-box mjx-container[display="true"] {
+  background: linear-gradient(135deg, #f0fafa 0%, #e6f7f7 100%);
+  border-color: #b2dfdb;
+}
+
+/* ===== COLLAPSIBLE SECTIONS ===== */
+details.q-details {
+  margin-top: 10px;
+}
+details.q-details > summary {
+  cursor: pointer;
+  background: linear-gradient(90deg, #e8eaf6, #f5f5f5);
+  border: 1px solid #c5cae9;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 1.0em;
+  color: #283593;
+  transition: all 0.2s;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+details.q-details > summary::-webkit-details-marker { display: none; }
+details.q-details > summary::before { content: '▶'; font-size: 0.8em; transition: transform 0.2s; display: inline-block; }
+details.q-details[open] > summary::before { transform: rotate(90deg); }
+details.q-details > summary:hover { background: linear-gradient(90deg, #c5cae9, #e8eaf6); }
+details.q-details[open] > summary {
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(90deg, #c5cae9, #dce0f5);
+  margin-bottom: 0;
+}
+details.q-details > .details-content {
+  border: 1px solid #c5cae9;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 16px;
+  background: #fafbff;
+}
+
+/* Mini Example collapsible */
+details.example-details {
+  margin-bottom: 14px;
+}
+details.example-details > summary {
+  cursor: pointer;
+  background: linear-gradient(90deg, #e0f7fa, #f0fafa);
+  border: 1px solid #80cbc4;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 1.0em;
+  color: #00695c;
+  transition: all 0.2s;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+details.example-details > summary::-webkit-details-marker { display: none; }
+details.example-details > summary::before { content: '▶'; font-size: 0.8em; transition: transform 0.2s; display: inline-block; }
+details.example-details[open] > summary::before { transform: rotate(90deg); }
+details.example-details > summary:hover { background: linear-gradient(90deg, #b2dfdb, #e0f7fa); }
+details.example-details[open] > summary {
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(90deg, #b2dfdb, #d0efeb);
+}
+details.example-details > .example-content {
+  border: 1px solid #80cbc4;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 16px;
+  background: #f0fafa;
+}
+
+/* Key formula highlight */
+.formula-highlight {
+  background: #fff3e0;
+  border-left: 4px solid #ff9800;
+  padding: 10px 16px;
+  border-radius: 6px;
+  margin: 8px 0;
+}
+
+/* Responsive tweak */
+@media (max-width: 600px) {
+  mjx-container { font-size: 105% !important; }
+  mjx-container[display="true"] { padding: 10px 12px !important; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>Revision Sheet — MAA HL Paper 3</h1>
+<div class="subtitle">IB Mathematics: Analysis and Approaches — Higher Level</div>
+<div class="badge">CALCULATOR ALLOWED — 55 marks — 1 hour — INVESTIGATION</div>
+</header>
+<div class="info-box">
+<h3>About Paper 3</h3>
+<p>Paper 3 is an <strong>investigation/exploration paper</strong>. It typically contains 1–2 extended questions that guide you through discovering mathematical concepts. You are expected to identify patterns, make conjectures, and prove results. The questions build on each other, so getting the early parts correct is crucial.</p>
+<p><strong>Note:</strong> The questions in this paper were primarily image-based in the PDF. Below is an analysis based on what was visible. Some specific expressions may differ from the original — please cross-reference with your physical copy.</p>
+</div>
+<!-- ==================== Q1 ==================== -->
+<div class="question-card">
+<h2>Question 1 — Self-Composite Linear Functions</h2>
+<div class="marks">Maximum mark: ~27 — Extended Investigation</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Functions — Composition of Linear Functions, Fixed Points, Iterative Behaviour</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>This investigation explores what happens when you repeatedly compose a linear function with itself. For \(f(x) = ax + b\):</p>
+<ul>
+<li>Find \(f \circ f\), \(f \circ f \circ f\), etc.</li>
+<li>Identify patterns in the coefficients</li>
+<li>Find fixed points (where \(f(x) = x\))</li>
+<li>Investigate convergence behaviour depending on \(|a|\)</li>
+<li>Generalise and prove results</li>
+</ul>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Function composition: \(f \circ f(x) = f(f(x))\)</li>
+<li>Geometric series: \(1 + a + a^2 + \ldots + a^{n-1} = \frac{a^n - 1}{a - 1}\)</li>
+<li>Fixed points: solving \(f(x) = x\)</li>
+<li>Pattern recognition and conjecture</li>
+<li>Proof by induction</li>
+<li>Convergence: when does \(a^n \to 0\)? (when \(|a| &lt; 1\))</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Algebraic errors in repeated composition — be systematic.</li>
+<li>Failing to notice the geometric series pattern in the constant term.</li>
+<li>Not stating the condition \(|a| &lt; 1\) for convergence.</li>
+<li>Weak or incomplete proofs by induction — always show base case, assumption, and inductive step.</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review:</p>
+<ul>
+<li><strong>Function composition</strong> — practise computing \(f(f(x))\) and \(f(f(f(x)))\)</li>
+<li><strong>Geometric series</strong> formula and its sum</li>
+<li><strong>Proof by induction</strong> — structure and common pitfalls</li>
+<li><strong>Fixed points</strong> and their graphical interpretation</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>For \(f(x) = ax + b\):</p>
+\[f^2(x) = f(f(x)) = a(ax+b)+b = a^2x + ab + b = a^2x + b(1+a)\]
+\[f^3(x) = a^3x + b(1 + a + a^2)\]
+<p><strong>General pattern:</strong> \(f^n(x) = a^n x + b \cdot \dfrac{a^n - 1}{a - 1}\) (when \(a \neq 1\)).</p>
+<p><strong>Fixed point:</strong> \(f(x) = x \implies ax + b = x \implies x = \dfrac{b}{1-a}\) (when \(a \neq 1\)).</p>
+<p><strong>Convergence:</strong> As \(n \to \infty\), if \(|a| &lt; 1\), then \(f^n(x) \to \dfrac{b}{1-a}\) (the fixed point).</p>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>In Paper 3, the early parts (a, b, c) give you specific cases to compute. Use these to <em>discover</em> the pattern before the question asks you to generalise. Write your conjecture clearly before attempting the proof.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== Q2 ==================== -->
+<div class="question-card">
+<h2>Question 2 — Points of Inflection and Quartic Curves</h2>
+<div class="marks">Maximum mark: ~28 — Extended Investigation</div>
+<div class="section-box topic-box">
+<h3>📘 Topic</h3>
+<p><strong>Calculus — Points of Inflection, Second Derivative, Quartic Functions</strong></p>
+</div><details class="q-details"><summary>Question Analysis — Click to expand</summary><div class="details-content"><div class="section-box asking-box">
+<h3>📝 What the question is asking</h3>
+<p>This investigation explores points of inflection of polynomial functions, particularly quartic (degree 4) curves. You are guided through:</p>
+<ul>
+<li>Finding points of inflection using the second derivative</li>
+<li>Investigating how the number and location of inflection points depend on parameters</li>
+<li>Exploring the relationship between inflection points and the shape of the curve</li>
+<li>Making and proving generalisations</li>
+</ul>
+</div><div class="section-box skills-box">
+<h3>🔧 Key IB Skills / Methods Needed</h3>
+<ul>
+<li>Differentiation: first and second derivatives of polynomials</li>
+<li>Point of inflection: \(f''(x) = 0\) with change of concavity</li>
+<li>Discriminant of the second derivative (when is \(f''(x) = 0\) solvable?)</li>
+<li>GDC for graphing and verifying</li>
+<li>Generalisation and proof</li>
+</ul>
+</div><div class="section-box mistakes-box">
+<h3>⚠️ Common Mistakes</h3>
+<ul>
+<li>Assuming \(f''(x) = 0\) always gives a point of inflection — you must check for a <em>change</em> in concavity.</li>
+<li>Not using the GDC to check your algebraic results graphically.</li>
+<li>Poor generalisation — being too specific or too vague.</li>
+<li>Not explaining reasoning in words (Paper 3 rewards communication).</li>
+</ul>
+</div><div class="section-box review-box">
+<h3>📖 If You Got It Wrong, Review This</h3>
+<p>Review:</p>
+<ul>
+<li><strong>Points of inflection</strong>: definition, necessary and sufficient conditions</li>
+<li><strong>Second derivative test</strong> for concavity</li>
+<li><strong>Quartic functions</strong>: shape, turning points, inflection points</li>
+<li><strong>Discriminant</strong> of a quadratic (since \(f''(x)\) for a quartic is itself quadratic)</li>
+</ul>
+</div><details class="example-details"><summary>💡 Mini Example / Worked Solution — Click to reveal</summary><div class="example-content"><div class="section-box example-box">
+
+<p>For a general quartic: \(f(x) = ax^4 + bx^3 + cx^2 + dx + e\):</p>
+\[f'(x) = 4ax^3 + 3bx^2 + 2cx + d\]
+\[f''(x) = 12ax^2 + 6bx + 2c\]
+<p>Points of inflection occur where \(f''(x) = 0\) and concavity changes. The number of inflection points depends on the discriminant of \(f''(x)\):</p>
+\[\Delta = (6b)^2 - 4(12a)(2c) = 36b^2 - 96ac\]
+<ul>
+<li>\(\Delta &gt; 0\): two points of inflection</li>
+<li>\(\Delta = 0\): one point of inflection (degenerate case — check for change in concavity)</li>
+<li>\(\Delta &lt; 0\): no points of inflection</li>
+</ul>
+</div></div></details><div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>Paper 3 marks are heavily weighted towards <strong>communication</strong> and <strong>reasoning</strong>. Even if you can't complete the proof, clearly stating your conjecture and explaining your observations can earn significant marks.</p>
+</div></div></details>
+
+
+
+
+
+
+</div>
+<!-- ==================== GENERAL PAPER 3 STRATEGIES ==================== -->
+<div class="question-card">
+<h2>General Paper 3 Strategies</h2>
+<div class="marks">Essential tips for the investigation paper</div>
+<div class="section-box asking-box">
+<h3>📝 How to Approach Paper 3</h3>
+<ol>
+<li><strong>Read the entire question first.</strong> Understand where the investigation is heading before you start writing.</li>
+<li><strong>Do the specific cases first.</strong> Parts (a) and (b) usually ask for specific computations that reveal a pattern.</li>
+<li><strong>Write conjectures clearly.</strong> Use "I conjecture that..." and state the general formula precisely with mathematical notation.</li>
+<li><strong>Use your GDC throughout.</strong> Graph functions, verify calculations, check patterns.</li>
+<li><strong>Show all working.</strong> Even for GDC results, sketch the graph and note key features.</li>
+<li><strong>Don't give up on later parts.</strong> Even if you couldn't prove part (c), you can often still do parts (d) onwards using the given/stated result.</li>
+</ol>
+</div>
+<div class="section-box skills-box">
+<h3>🔧 Key Paper 3 Techniques</h3>
+<ul>
+<li><strong>Proof by induction:</strong> Base case → Assume for \(n=k\) → Prove for \(n=k+1\) → Conclude</li>
+<li><strong>Pattern recognition:</strong> Compute several cases, organise in a table, identify the formula</li>
+<li><strong>Conjecture:</strong> State clearly what you believe to be true, based on your evidence</li>
+<li><strong>Counter-examples:</strong> If asked to disprove, one counter-example is sufficient</li>
+<li><strong>Generalisation:</strong> Move from specific cases to a general formula or statement</li>
+</ul>
+</div>
+<div class="section-box tip-box">
+<h3>🎯 Exam Tip</h3>
+<p>Paper 3 is designed so that even strong students won't finish everything perfectly. Focus on getting the early parts correct and communicating clearly. Quality of reasoning matters more than quantity of answers.</p>
+</div>
+</div>
+<!-- ==================== SUMMARY ==================== -->
+<div class="summary-card">
+<h2>📋 Revision Summary — HL Paper 3</h2>
+<h3 style="margin-top:12px">Key Topics Covered</h3>
+<ul class="checklist">
+<li>Function composition and iteration (self-composite functions)</li>
+<li>Geometric series and their connection to iterated functions</li>
+<li>Fixed points of functions</li>
+<li>Convergence conditions (\(|a| &lt; 1\))</li>
+<li>Points of inflection (second derivative analysis)</li>
+<li>Quartic functions and their shape classification</li>
+<li>Discriminant analysis for number of inflection points</li>
+<li>Proof by induction</li>
+<li>Pattern recognition and conjecture writing</li>
+<li>Mathematical communication and reasoning</li>
+</ul>
+<h3 style="margin-top:20px">Proof by Induction Template</h3>
+<p style="margin-top:8px;padding:12px;background:rgba(255,255,255,0.1);border-radius:8px;font-size:.93em">
+<strong>1. Base case:</strong> Show the statement is true for \(n = 1\) (or the smallest value).<br/>
+<strong>2. Inductive hypothesis:</strong> Assume the statement is true for \(n = k\).<br/>
+<strong>3. Inductive step:</strong> Using the assumption, prove the statement for \(n = k+1\).<br/>
+<strong>4. Conclusion:</strong> "Since the statement is true for \(n=1\) and the truth for \(n=k\) implies truth for \(n=k+1\), by the principle of mathematical induction, the statement is true for all \(n \in \mathbb{N}\)."
+</p>
+</div>
+</div>
+</body>
+</html>
